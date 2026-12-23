@@ -10,8 +10,7 @@ import dash_bootstrap_components as dbc
 import plotly.graph_objects as go
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
-from config import (DATA_FINAL, DATA_PROC, ROOT, TARGET_LEAGUES, SCOUTING_WEIGHTS,
-                    EXCLUDED_NATIONALITIES)
+from config import (DATA_FINAL, DATA_PROC, ROOT, TARGET_LEAGUES, SCOUTING_WEIGHTS)
 from players import matrices_match, unique_players
 from similarity import build_similarity_matrices, get_similar_players
 

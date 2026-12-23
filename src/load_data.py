@@ -5,7 +5,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
 from config import (DATA_RAW, DATA_PROC, POSITION_GROUP_MAP, LEAGUE_DIFFICULTY,
-                    EXCLUDED_NATIONALITIES, MIN_MINUTES, MIN_AGE, MAX_AGE)
+                    MIN_MINUTES, MIN_AGE, MAX_AGE)
 
 RENAME_MAP = {
     "Player":               "player",
@@ -95,13 +95,6 @@ def apply_filters(df):
     df = df[(df["age"] >= MIN_AGE) & (df["age"] <= MAX_AGE)]
     print(f"After age {MIN_AGE}-{MAX_AGE}: {len(df)} (removed {n0-len(df)})")
 
-    if "nationality" in df.columns:
-        n0 = len(df)
-        excl_lower = [e.lower() for e in EXCLUDED_NATIONALITIES]
-        nat_str = df["nationality"].fillna("").astype(str).str.lower()
-        excl_mask = nat_str.str.contains("|".join(excl_lower), na=False)
-        df = df[~excl_mask]
-        print(f"After removing Israeli players: {len(df)} (removed {n0-len(df)})")
     return df
 
 
@@ -357,22 +350,13 @@ def run():
     t1 = df["position_group"].isna().sum() == 0
     print(f"TEST 3.1 position_group no nulls: {'PASS' if t1 else 'FAIL'}")
 
-    if "nationality" in df.columns:
-        excl_lower = [e.lower() for e in EXCLUDED_NATIONALITIES]
-        nat_str = df["nationality"].fillna("").astype(str).str.lower()
-        bad = nat_str.str.contains("|".join(excl_lower), na=False).any()
-        t2 = not bad
-    else:
-        t2 = True
-    print(f"TEST 3.2 no Israeli players: {'PASS' if t2 else 'FAIL'}")
-
     t3 = (df["minutes"] >= MIN_MINUTES).all()
-    print(f"TEST 3.3 minutes >= {MIN_MINUTES}: {'PASS' if t3 else 'FAIL'}")
+    print(f"TEST 3.2 minutes >= {MIN_MINUTES}: {'PASS' if t3 else 'FAIL'}")
 
     t4 = "market_value_m" in df.columns
-    print(f"TEST 3.4 market_value_m column exists: {'PASS' if t4 else 'FAIL'}")
+    print(f"TEST 3.3 market_value_m column exists: {'PASS' if t4 else 'FAIL'}")
 
-    print("\nTEST 3.5 - Sample rows:")
+    print("\nTEST 3.4 - Sample rows:")
     show_cols = [c for c in ["player","team","league_clean","position_group",
                               "age","minutes","goals","market_value_m"] if c in df.columns]
     print(df[show_cols].sample(5, random_state=42).to_string(index=False))

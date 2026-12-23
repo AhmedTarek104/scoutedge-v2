@@ -10,7 +10,7 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() not in ("utf-8","utf8"):
 from sklearn.metrics.pairwise import cosine_similarity
 
 sys.path.insert(0, str(Path(__file__).parent))
-from config import DATA_FINAL, DATA_PROC, TARGET_LEAGUES, EXCLUDED_NATIONALITIES
+from config import DATA_FINAL, DATA_PROC, TARGET_LEAGUES
 
 # 5b. Position-specific feature sets for style similarity
 SIMILARITY_FEATURES = {
@@ -122,13 +122,6 @@ def get_similar_players(
 
     # CRITICAL: enforce same position group (should already be true from matrix)
     result = result[result["position_group"] == pos_group]
-
-    # Filter: exclude Israeli nationality
-    if "nationality" in result.columns:
-        excl_lower = [e.lower() for e in EXCLUDED_NATIONALITIES]
-        nat_str = result["nationality"].fillna("").astype(str).str.lower()
-        excl_mask = nat_str.str.contains("|".join(excl_lower), na=False)
-        result = result[~excl_mask]
 
     # Filter: budget
     if max_market_value_m is not None:

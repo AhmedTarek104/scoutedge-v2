@@ -2,7 +2,7 @@
 
 A football recruitment platform designed around Al Ahly SC's squad needs, covering **3,025 players across 13 leagues** with market value intelligence, similarity search, and squad gap analysis.
 
-**Live app:** [https://practical-hope-production-87ab.up.railway.app/](https://practical-hope-production-87ab.up.railway.app/)
+The hosted app is offline. To run it yourself, see [Local setup](#local-setup).
 
 ---
 
