@@ -1,0 +1,1254 @@
+player,team,league_clean,position_group,age,minutes,raw_scouting_score,value_2024,value_start,value_end,growth_score,change_pct
+Tom Sparrow,Motherwell,Scottish Premiership,FB,22.0,1542,58.5,,0.1,0.1,100.0,0.0
+Tyler Dibling,Southampton,Premier League,W,18.0,1874,31.4,,25.0,30.0,99.9,20.0
+Myles Lewis-Skelly,Arsenal,Premier League,CB,17.0,1369,36.9,,45.0,40.0,99.8,-11.1
+Bastien Meupiyou,Alverca,Primeira Liga,CB,19.0,2612,46.9,0.8,2.5,4.0,99.8,60.0
+Jayden Meghoma,Rangers,Scottish Premiership,FB,19.0,2094,48.3,,0.5,0.75,99.7,50.0
+Nelson Abbey,Rio Ave,Primeira Liga,CB,21.0,2082,63.1,0.5,0.7,1.0,99.6,42.9
+Coba da Costa,Getafe,La Liga,AM,22.0,1006,25.1,,3.0,2.5,99.5,-16.7
+Nhoa Sangui,Reims,Ligue 1,FB,18.0,1158,31.4,,2.5,5.0,99.4,100.0
+Edan Diop,Cercle Brugge,Belgian Pro League,CM,20.0,2597,68.3,2.0,0.6,2.0,99.4,233.3
+Thijmen Blokzijl,Groningen,Eredivisie,CB,20.0,3046,20.0,0.9,2.0,3.5,99.3,75.0
+Yllan Okou,La Louvière,Belgian Pro League,CB,22.0,2713,66.7,0.9,0.8,1.2,99.2,50.0
+Noah Mbamba,Dender,Belgian Pro League,CM,20.0,2687,38.0,2.5,1.5,1.5,99.1,0.0
+Steve Ngoura,Cercle Brugge,Belgian Pro League,ST,20.0,2075,44.0,0.4,0.8,2.0,99.0,150.0
+Pablo,Gil Vicente FC,Primeira Liga,ST,21.0,945,84.5,0.4,0.8,5.0,99.0,525.0
+Tika de Jonge,Groningen,Eredivisie,CM,22.0,2041,43.6,0.1,0.9,1.3,98.9,44.4
+Saba Goglichidze,Empoli,Serie A,CB,20.0,2539,45.3,0.3,8.0,4.5,98.8,-43.8
+Mimeirhel Benita,Heracles Almelo,Eredivisie,FB,21.0,1447,77.6,0.85,1.0,0.7,98.7,-30.0
+Omar El Hilali,Espanyol,La Liga,CB,20.0,3153,71.4,2.0,15.0,15.0,98.6,0.0
+Marvin Elimbi,Gil Vicente FC,Primeira Liga,CB,22.0,2430,21.4,0.75,0.75,2.5,98.6,233.3
+Vasilios Zagaritis,Heerenveen,Eredivisie,CB,24.0,2802,73.0,0.4,0.7,2.0,98.5,185.7
+Rabby Nzingoula,Montpellier,Ligue 1,CM,18.0,1689,25.5,0.3,2.5,2.0,98.4,-20.0
+Luciano Valente,Feyenoord,Eredivisie,CM,21.0,2543,67.6,0.85,7.0,18.0,98.3,157.1
+Yanis Begraoui,Estoril,Primeira Liga,ST,24.0,2719,71.0,0.9,3.5,4.0,98.2,14.3
+Matheus Dias,Nacional,Primeira Liga,DM,23.0,2434,58.9,2.0,1.5,1.5,98.2,0.0
+Samuel Dahl,Benfica,Primeira Liga,CB,22.0,2860,49.8,3.0,7.0,9.0,98.1,28.6
+Flávio Nazinho,Cercle Brugge,Belgian Pro League,FB,22.0,2553,84.7,1.2,3.0,4.0,98.0,33.3
+Kévin Boma,Estoril,Primeira Liga,CB,22.0,1721,55.4,0.4,4.0,4.0,97.9,0.0
+Etienne Camara,Charleroi,Belgian Pro League,CM,22.0,3016,43.8,1.5,1.8,2.5,97.8,38.9
+Jasper Dahlhaus,Fortuna Sittard,Eredivisie,CB,23.0,2115,73.1,0.45,1.0,1.3,97.8,30.0
+Christopher Scott,Antwerp,Belgian Pro League,CM,23.0,2195,63.6,0.6,0.5,0.6,97.7,20.0
+Diego Moreira,Strasbourg,Ligue 1,FB,19.0,2568,73.3,3.0,18.0,18.0,97.6,0.0
+André Inácio,Rio Ave,Primeira Liga,W,23.0,1491,81.0,0.6,2.5,4.0,97.5,60.0
+Diego Coppola,Hellas Verona,Serie A,CB,20.0,2927,54.8,6.0,10.0,10.0,97.4,0.0
+Check Keita,Charleroi,Belgian Pro League,CB,22.0,3435,12.3,1.5,2.0,2.5,97.4,25.0
+Esmir Bajraktarevic,PSV,Eredivisie,AM,20.0,1074,84.9,2.0,3.0,5.0,97.3,66.7
+Mamadou Sarr,Strasbourg,Ligue 1,CB,18.0,2365,33.4,1.0,20.0,25.0,97.2,25.0
+Juan Santos,Göztepe,Super Lig,ST,23.0,2571,62.0,0.8,2.5,4.0,97.1,60.0
+Thijs Oosting,Zwolle,Eredivisie,CM,25.0,2629,66.3,0.7,0.5,0.7,97.0,40.0
+Pau Navarro,Villarreal,La Liga,CB,19.0,916,59.0,0.2,3.0,5.0,97.0,66.7
+Dinis Pinto,Moreirense,Primeira Liga,CB,24.0,2008,56.0,0.5,1.5,3.0,96.9,100.0
+Andreas Poulsen,Silkeborg,Superliga,CB,25.0,1910,69.3,0.5,0.7,0.85,96.8,21.4
+Mateus Fernandes,Southampton,Premier League,CM,20.0,2909,50.4,8.0,15.0,32.0,96.7,113.3
+Sherel Floranus,Zwolle,Eredivisie,CB,26.0,2794,80.7,0.7,0.85,0.8,96.6,-5.9
+Brandon Aguilera,Rio Ave,Primeira Liga,CM,22.0,1370,22.3,0.3,1.5,2.0,96.6,33.3
+Pedro Ganchas,Silkeborg,Superliga,CB,25.0,2544,54.4,0.7,1.5,1.7,96.5,13.3
+Jordan Holsgrove,Estoril,Primeira Liga,CM,25.0,2830,57.5,0.9,3.5,3.5,96.4,0.0
+Felipe Augusto,Trabzonspor,Super Lig,AM,21.0,2185,44.2,3.0,2.2,6.0,96.3,172.7
+Pablo Gozalbez,Arouca,Primeira Liga,CM,24.0,1068,62.4,0.8,0.5,0.5,96.2,0.0
+Pietro Comuzzo,Fiorentina,Serie A,CB,19.0,2110,45.4,0.7,25.0,23.0,96.2,-8.0
+Paulo Victor,Santa Clara,Primeira Liga,FB,24.0,1352,69.4,1.5,0.8,1.0,96.1,25.0
+Luís Esteves,Gil Vicente FC,Primeira Liga,CM,27.0,2754,78.5,0.7,1.0,2.0,96.0,100.0
+Youri Baas,Ajax,Eredivisie,CB,22.0,2759,51.0,1.0,12.0,16.0,95.9,33.3
+Lucas Stassin,Saint-Étienne,Ligue 1,ST,19.0,1887,73.7,3.0,18.0,15.0,95.8,-16.7
+Yarek Gasiorowski,PSV,Eredivisie,CB,20.0,2145,62.7,15.0,7.5,16.0,95.8,113.3
+Youri Regeer,Ajax,Eredivisie,DM,21.0,1688,74.8,3.5,6.0,5.0,95.7,-16.7
+Victor Hugo,Atlético Mineiro,Serie A (Brazil),AM,22.0,1204,39.8,5.0,4.2,3.5,95.6,-16.7
+Tiago Araújo,Gent,Belgian Pro League,FB,24.0,2688,49.4,0.8,1.3,1.5,95.5,15.4
+Matthew Hoppe,SønderjyskE,Superliga,ST,24.0,1905,26.7,0.6,0.5,0.65,95.5,30.0
+Reda Belahyane,Hellas Verona,Serie A,CM,20.0,1658,51.3,0.5,10.0,8.5,95.4,-15.0
+José Fontán,Arouca,Primeira Liga,CB,25.0,2543,40.1,1.0,2.0,1.0,95.3,-50.0
+Julius Dirksen,Go Ahead Eagles,Eredivisie,CB,22.0,1158,31.8,0.55,0.4,0.35,95.2,-12.5
+Marcos Vinicios Sorriso,Famalicão,Primeira Liga,AM,24.0,2784,40.1,2.5,5.0,5.0,95.1,0.0
+César Tárrega,Valencia,La Liga,CB,22.0,3026,55.2,1.5,10.0,15.0,95.1,50.0
+Daniele Ghilardi,Hellas Verona,Serie A,CB,21.0,2029,64.3,1.6,5.0,8.0,95.0,60.0
+Carmona,Sevilla,La Liga,CB,22.0,2942,74.8,3.5,12.0,12.0,94.9,0.0
+Milan Smit,Go Ahead Eagles,Eredivisie,ST,22.0,1364,62.7,0.75,1.5,2.0,94.8,33.3
+Justin de Haas,Famalicão,Primeira Liga,CB,25.0,2790,38.3,0.8,3.0,4.0,94.7,33.3
+Joshua Kitolano,Sparta Rotterdam,Eredivisie,CM,23.0,2623,53.9,4.5,2.5,2.0,94.7,-20.0
+Andri Fannar Baldursson,Kasımpaşa,Super Lig,CM,23.0,2713,18.0,1.8,0.6,1.5,94.6,150.0
+Marious Vrousai,Rio Ave,Primeira Liga,DM,27.0,2521,94.3,1.0,2.0,2.5,94.5,25.0
+Milos Kerkez,Bournemouth,Premier League,CB,20.0,3336,37.8,20.0,45.0,40.0,94.4,-11.1
+Gabriel Vieira,Santa Clara,Primeira Liga,W,23.0,2235,33.3,1.7,5.0,4.0,94.3,-20.0
+Leonardo Realpe,Famalicão,Primeira Liga,CB,24.0,1701,57.6,1.0,1.5,4.0,94.3,166.7
+Iván Fresneda,Sporting CP,Primeira Liga,CB,20.0,1596,36.6,9.0,8.0,12.0,94.2,50.0
+Lequincio Zeefuik,Heracles Almelo,Eredivisie,ST,20.0,1061,12.8,1.0,0.85,0.85,94.1,0.0
+Guela Doué,Strasbourg,Ligue 1,CB,21.0,2717,76.6,7.0,18.0,18.0,94.0,0.0
+Lewis Hall,Newcastle Utd,Premier League,CB,19.0,2189,61.5,18.0,32.0,32.0,93.9,0.0
+Christos Tzolis,Club Brugge,Belgian Pro League,AM,23.0,3068,97.2,10.0,25.0,30.0,93.9,20.0
+Jon Martin,Real Sociedad,La Liga,CB,18.0,904,59.2,2.0,8.0,10.0,93.8,25.0
+Lasse Rosenboom,Holstein Kiel,Bundesliga,CB,22.0,1734,60.8,0.5,1.5,1.2,93.7,-20.0
+Christantus Uche,Getafe,La Liga,W,21.0,2486,27.5,0.4,15.0,15.0,93.6,0.0
+Jesús Ramírez,Nacional,Primeira Liga,ST,27.0,2883,61.8,0.9,1.0,2.0,93.5,100.0
+Tom Bischof,Hoffenheim,Bundesliga,AM,19.0,2559,46.9,3.5,30.0,40.0,93.5,33.3
+Shola Shoretire,Zwolle,Eredivisie,W,21.0,1646,39.7,4.0,2.5,2.0,93.4,-20.0
+Gustavo Marques,RB Bragantino,Serie A (Brazil),CB,24.0,1355,40.5,1.4,1.4,1.4,93.3,0.0
+Tim Oermann,Bochum,Bundesliga,CB,20.0,2213,42.0,4.0,5.0,4.0,93.2,-20.0
+Larra,Casa Pia,Primeira Liga,CM,27.0,2843,66.2,1.0,2.0,2.0,93.1,0.0
+Fredrik Hammer,Mechelen,Belgian Pro League,CM,24.0,3364,21.6,1.2,1.5,3.0,93.1,100.0
+Cristhian Mosquera,Valencia,La Liga,CB,20.0,3319,48.3,30.0,30.0,35.0,93.0,16.7
+Lukas Ullrich,Gladbach,Bundesliga,CB,20.0,1903,40.9,0.75,8.0,7.0,92.9,-12.5
+Jonathan Panzo,Rio Ave,Primeira Liga,CB,24.0,1094,73.7,1.2,1.2,1.5,92.8,25.0
+Illia Zabarnyi,Bournemouth,Premier League,CB,21.0,3109,69.1,32.0,42.0,50.0,92.7,19.0
+Tommy St. Jago,Mechelen,Belgian Pro League,CB,25.0,2282,65.5,0.7,1.0,1.2,92.7,20.0
+Enzo Boyomo,Osasuna,La Liga,CB,22.0,2987,63.4,3.0,20.0,20.0,92.6,0.0
+Bryan Reynolds,Westerlo,Belgian Pro League,CB,24.0,3493,29.2,3.0,3.5,3.5,92.5,0.0
+Allahyar Sayyadmanesh,Westerlo,Belgian Pro League,CM,24.0,2223,73.9,1.8,4.0,2.5,92.4,-37.5
+Shawn Adewoye,Fortuna Sittard,Eredivisie,CB,25.0,2018,85.2,1.3,1.3,1.3,92.3,0.0
+Andrey Santos,Strasbourg,Ligue 1,CM,20.0,2855,68.0,15.0,35.0,40.0,92.3,14.3
+Ahmetcan Kaplan,NEC Nijmegen,Eredivisie,CB,22.0,2044,68.7,10.0,5.0,5.0,92.2,0.0
+Aiham Ousou,Charleroi,Belgian Pro League,CB,25.0,3393,40.5,1.8,2.5,3.0,92.1,20.0
+Syb Van Ottele,Fortuna Sittard,Eredivisie,FB,23.0,900,63.1,0.7,1.0,0.8,92.0,-20.0
+Omari Hutchinson,Ipswich Town,Premier League,AM,20.0,2583,28.4,7.0,22.0,30.0,91.9,36.4
+Sem Scheperman,Heracles Almelo,Eredivisie,CM,23.0,1122,45.5,0.3,0.9,0.7,91.9,-22.2
+Nnamdi Collins,Eint Frankfurt,Bundesliga,CB,20.0,1489,67.9,1.0,10.0,15.0,91.8,50.0
+Victor Bernth Kristiansen,Leicester City,Premier League,CB,21.0,2482,55.9,15.0,15.0,14.0,91.7,-6.7
+Gabriel Moscardo,Braga,Primeira Liga,FB,19.0,953,33.3,15.0,8.0,7.0,91.6,-12.5
+Elliot Anderson,Nott'ham Forest,Premier League,CM,21.0,2728,61.1,15.0,32.0,60.0,91.5,87.5
+Jack Hinshelwood,Brighton,Premier League,DM,19.0,1842,52.1,16.0,24.0,22.0,91.5,-8.3
+Lucas Oliveira Rosa,Ajax,Eredivisie,CB,25.0,2145,93.0,1.2,3.0,4.0,91.4,33.3
+Enzo Tchato,Montpellier,Ligue 1,CB,21.0,1899,40.5,2.5,2.5,1.8,91.3,-28.0
+Antoine Hainaut,Parma,Serie A,FB,22.0,1206,42.1,0.35,1.0,1.7,91.2,70.0
+Yasin Ayari,Brighton,Premier League,CM,20.0,1965,44.3,4.5,22.0,30.0,91.1,36.4
+Mikael Ellertsson,Venezia,Serie A,FB,22.0,2470,28.4,2.0,3.4,3.5,91.1,2.9
+Charlie Cresswell,Toulouse,Ligue 1,CB,21.0,2592,50.6,4.0,10.0,15.0,91.0,50.0
+Gvidas Gineitis,Torino,Serie A,CM,20.0,1430,46.2,2.0,6.0,5.5,90.9,-8.3
+Patrick Dorgu,Lecce,Serie A,FB,19.0,1840,61.8,12.0,25.0,30.0,90.8,20.0
+Max Geschwill,Holstein Kiel,Bundesliga,CB,23.0,1282,82.5,0.5,1.5,1.2,90.7,-20.0
+Thierry Lutonda,La Louvière,Belgian Pro League,DM,24.0,1721,33.8,0.4,0.3,0.6,90.7,100.0
+Bart van Rooij,Twente,Eredivisie,CB,24.0,2923,47.1,2.0,6.0,7.0,90.6,16.7
+Willy Kambwala,Villarreal,La Liga,CB,19.0,1117,45.9,5.0,4.0,4.0,90.5,0.0
+Oussama Targhalline,Feyenoord,Eredivisie,CM,23.0,1905,67.2,2.5,4.0,8.0,90.4,100.0
+Tom Rothe,Union Berlin,Bundesliga,FB,19.0,1670,55.8,8.0,10.0,10.0,90.3,0.0
+Lamine Camara,Monaco,Ligue 1,CM,20.0,2054,78.0,10.0,22.0,30.0,90.3,36.4
+Daníel Leó Grétarsson,SønderjyskE,Superliga,CB,29.0,2219,90.6,0.35,0.5,0.5,90.2,0.0
+Alberto Moleiro,Las Palmas,La Liga,W,20.0,2714,45.6,15.0,25.0,30.0,90.1,20.0
+Ayyoub Bouaddi,Lille,Ligue 1,CM,16.0,1151,35.7,6.0,28.0,40.0,90.0,42.9
+Nathan Zeze,Nantes,Ligue 1,CB,19.0,1512,61.6,5.0,15.0,18.0,89.9,20.0
+Christian Mawissa,Monaco,Ligue 1,CB,19.0,1501,67.7,9.0,15.0,15.0,89.9,0.0
+Philipp Treu,St. Pauli,Bundesliga,DM,23.0,2881,55.0,2.0,5.0,8.0,89.8,60.0
+Dogucan Haspolat,Westerlo,Belgian Pro League,CM,25.0,3393,42.5,1.2,5.0,5.0,89.7,0.0
+Hugo Sotelo,Celta Vigo,La Liga,CM,20.0,1254,51.4,2.5,4.0,9.0,89.6,125.0
+Carlos Baleba,Brighton,Premier League,CM,20.0,2661,44.2,22.0,40.0,60.0,89.5,50.0
+Will Ferry,Dundee United,Scottish Premiership,CM,24.0,2885,75.0,0.275,0.8,0.8,89.5,0.0
+Aimar Oroz,Osasuna,La Liga,CM,22.0,2966,60.0,15.0,15.0,9.0,89.4,-40.0
+Melih Ibrahimoglu,Konyaspor,Super Lig,CM,25.0,2274,27.1,0.325,0.7,1.8,89.3,157.1
+Félix Lemaréchal,Strasbourg,Ligue 1,AM,20.0,1779,56.7,5.0,10.0,10.0,89.2,0.0
+Jan Žambůrek,Heracles Almelo,Eredivisie,CM,24.0,1724,22.1,0.6,0.45,0.5,89.1,11.1
+Marcos López,FC Copenhagen,Superliga,FB,25.0,2159,63.3,3.0,2.5,3.5,89.1,40.0
+Levi Colwill,Chelsea,Premier League,CB,21.0,3149,56.0,50.0,55.0,50.0,89.0,-9.1
+Yankuba Minteh,Brighton,Premier League,W,20.0,1838,65.9,16.0,30.0,40.0,88.9,33.3
+Souffian El Karouani,Utrecht,Eredivisie,CB,24.0,2833,60.1,2.4,9.0,15.0,88.8,66.7
+Jean Gorby,Braga,Primeira Liga,CM,23.0,1712,19.6,0.75,4.0,7.0,88.7,75.0
+Arthur Chaves,Hoffenheim,Bundesliga,CB,23.0,2185,74.3,1.2,5.0,5.0,88.7,0.0
+Mitchell van Bergen,Sparta Rotterdam,Eredivisie,AM,25.0,2326,39.2,0.9,1.5,1.0,88.6,-33.3
+Sphephelo Sithole,Tondela,Primeira Liga,CM,26.0,1543,20.3,0.275,0.2,0.6,88.5,200.0
+Badredine Bouanani,Nice,Ligue 1,AM,19.0,1099,64.5,5.0,7.0,12.0,88.4,71.4
+Niccolò Pisilli,Roma,Serie A,CM,19.0,1227,45.1,3.5,13.0,12.0,88.3,-7.7
+Thalisson Kelven,Gençlerbirliği,Super Lig,CB,27.0,2526,54.5,0.5,0.7,0.7,88.3,0.0
+Adam Obert,Cagliari,Serie A,CB,21.0,1077,67.9,3.5,3.0,4.0,88.2,33.3
+António Silva,Benfica,Primeira Liga,CB,21.0,1862,62.6,45.0,32.0,30.0,88.1,-6.2
+Valentino Livramento,Newcastle Utd,Premier League,CB,21.0,2840,53.6,35.0,40.0,40.0,88.0,0.0
+Arnau Martinez,Girona,La Liga,FB,21.0,2624,40.1,10.0,10.0,10.0,87.9,0.0
+Gianluca Busio,Venezia,Serie A,CM,22.0,2518,40.4,6.5,6.0,5.5,87.9,-8.3
+Paul Nebel,Mainz 05,Bundesliga,CM,21.0,2345,61.2,3.5,24.0,18.0,87.8,-25.0
+Ki-Jana Hoever,Auxerre,Ligue 1,CB,22.0,2124,60.9,4.5,5.0,5.0,87.7,0.0
+Emanuel Emegha,Strasbourg,Ligue 1,ST,21.0,2293,81.0,12.0,25.0,28.0,87.6,12.0
+Antoine Joujou,Le Havre,Ligue 1,AM,21.0,943,62.1,1.5,2.0,2.0,87.5,0.0
+Paul Wanner,Heidenheim,Bundesliga,AM,18.0,1771,28.9,8.0,18.0,14.0,87.5,-22.2
+Jaydee Canvot,Toulouse,Ligue 1,FB,18.0,1106,22.6,,4.0,20.0,87.4,400.0
+Benjamin Tahirovic,Brøndby,Superliga,CM,22.0,1204,46.9,5.0,3.0,4.5,87.3,50.0
+João Carvalho,Estoril,Primeira Liga,AM,28.0,2791,74.7,1.2,3.0,3.0,87.2,0.0
+Liberato Cacace,Empoli,Serie A,DM,23.0,2230,40.8,2.0,3.0,3.0,87.2,0.0
+Daan Rots,Twente,Eredivisie,AM,24.0,2359,61.0,7.0,4.0,2.5,87.1,-37.5
+Richonell Margaret,Go Ahead Eagles,Eredivisie,AM,24.0,1031,42.3,0.35,0.7,0.7,87.0,0.0
+Andrea Carboni,Monza,Serie A,CB,23.0,2191,50.3,4.0,2.8,2.5,86.9,-10.7
+Dean James,Go Ahead Eagles,Eredivisie,CB,25.0,1617,55.1,0.25,1.8,2.0,86.8,11.1
+Morgan Rogers,Aston Villa,Premier League,W,22.0,3114,55.5,15.0,55.0,70.0,86.8,27.3
+Moisés Caicedo,Chelsea,Premier League,DM,22.0,3351,81.6,75.0,90.0,110.0,86.7,22.2
+Eliesse Ben Seghir,Monaco,Ligue 1,AM,19.0,1750,65.3,15.0,28.0,24.0,86.6,-14.3
+Murillo,Nott'ham Forest,Premier League,CB,22.0,3188,63.0,35.0,55.0,55.0,86.5,0.0
+Taylor Harwood-Bellis,Southampton,Premier League,CB,22.0,2825,53.6,22.0,22.0,20.0,86.4,-9.1
+Joe Scally,Gladbach,Bundesliga,CB,21.0,2578,42.0,10.0,10.0,7.0,86.4,-30.0
+Konstantinos Koulierakis,Wolfsburg,Bundesliga,CB,20.0,2468,45.0,8.0,25.0,25.0,86.3,0.0
+Francisco Trincão,Sporting CP,Primeira Liga,CM,25.0,2847,90.0,20.0,35.0,35.0,86.2,0.0
+Gabriele Zappa,Cagliari,Serie A,CB,24.0,3060,28.2,2.5,4.0,4.0,86.1,0.0
+Máximo Perrone,Como,Serie A,CM,21.0,1857,68.2,9.0,12.0,25.0,86.0,108.3
+Ignace Van Der Brempt,Como,Serie A,CB,22.0,1257,69.1,3.0,4.0,3.5,86.0,-12.5
+Zico Buurmeester,Zwolle,Eredivisie,CM,23.0,1503,31.5,0.7,3.5,2.5,85.9,-28.6
+Alejandro Marqués,Estoril,Primeira Liga,ST,24.0,1150,35.4,1.0,2.5,1.5,85.8,-40.0
+Jordan James,Rennes,Ligue 1,CM,20.0,1178,60.2,4.5,8.0,8.0,85.7,0.0
+Roberto Piccoli,Cagliari,Serie A,ST,23.0,3127,34.8,4.0,12.0,18.0,85.6,50.0
+Rick van Drongelen,Samsunspor,Super Lig,CB,26.0,2823,48.0,1.4,2.7,4.0,85.6,48.1
+Matthis Abline,Nantes,Ligue 1,ST,21.0,2768,31.7,6.0,18.0,20.0,85.5,11.1
+Ngal'Ayel Mukau,Lille,Ligue 1,CM,19.0,1190,45.1,3.0,15.0,12.0,85.4,-20.0
+Yoann Cathline,Utrecht,Eredivisie,AM,23.0,1884,51.7,2.0,8.0,7.0,85.3,-12.5
+Cole Palmer,Chelsea,Premier League,AM,22.0,3191,86.1,80.0,120.0,120.0,85.2,0.0
+Lucas Bergvall,Tottenham,Premier League,CM,18.0,1212,36.1,10.0,38.0,40.0,85.2,5.3
+Lorenzo Colombo,Empoli,Serie A,W,22.0,2233,39.3,6.0,5.0,6.0,85.1,20.0
+Kilian Fischer,Wolfsburg,Bundesliga,CB,23.0,2297,61.9,1.5,6.0,7.5,85.0,25.0
+Rayan Cherki,Lyon,Ligue 1,W,20.0,2041,80.6,25.0,45.0,50.0,84.9,11.1
+David Nemeth,St. Pauli,Bundesliga,CB,23.0,2137,50.0,0.8,4.0,4.0,84.8,0.0
+Lucas Da Cunha,Como,Serie A,CM,23.0,2613,62.3,6.5,10.0,15.0,84.8,50.0
+Jean-Manuel Mbom,Viborg,Superliga,CB,25.0,1591,31.4,0.85,1.2,1.5,84.7,25.0
+Jesus Vazquez,Valencia,La Liga,CB,21.0,919,59.2,3.0,3.0,3.0,84.6,0.0
+Sebastiano Esposito,Empoli,Serie A,W,22.0,2331,42.2,5.0,8.5,9.0,84.5,5.9
+Kike Salas,Sevilla,La Liga,CB,22.0,2238,56.7,10.0,8.0,6.0,84.4,-25.0
+Gil Bastião Dias,Famalicão,Primeira Liga,AM,28.0,2494,61.0,0.9,1.5,1.5,84.4,0.0
+Francisco Reis Ferreira,Estoril,Primeira Liga,CB,28.0,1636,91.8,1.0,0.7,0.6,84.3,-14.3
+Miguel Nóbrega,Vitória Guimarães,Primeira Liga,CB,25.0,1001,15.2,0.6,0.4,0.4,84.2,0.0
+Gustavo Klismahn,Santa Clara,Primeira Liga,AM,25.0,1100,20.8,0.55,0.6,0.5,84.1,-16.7
+Ricardo Pepi,PSV,Eredivisie,ST,22.0,1412,84.8,12.0,16.0,15.0,84.0,-6.2
+Ole Pohlmann,Rio Ave,Primeira Liga,W,24.0,1722,11.1,1.5,2.5,1.5,84.0,-40.0
+Kikas,Estrela,Primeira Liga,ST,26.0,1204,64.8,0.8,1.0,1.0,83.9,0.0
+Gabriel Veiga,Porto,Primeira Liga,CM,23.0,1615,87.5,25.0,18.0,23.0,83.8,27.8
+Joško Gvardiol,Manchester City,Premier League,CB,22.0,3277,66.4,75.0,75.0,70.0,83.7,-6.7
+El Chadaille Bitshiabu,RB Leipzig,Bundesliga,CB,19.0,1130,75.4,12.0,18.0,15.0,83.6,-16.7
+Couhaib Driouech,PSV,Eredivisie,CM,23.0,964,97.9,4.0,4.0,6.0,83.6,50.0
+Felix Beijmo,AGF,Superliga,FB,27.0,2785,45.4,1.5,2.0,2.5,83.5,25.0
+Rico Lewis,Manchester City,Premier League,FB,19.0,1893,38.2,38.0,40.0,35.0,83.4,-12.5
+Nathaniel Brown,Eint Frankfurt,Bundesliga,FB,21.0,1947,70.8,3.0,22.0,35.0,83.3,59.1
+Simon Elisor,Famalicão,Primeira Liga,ST,26.0,2040,16.5,1.0,1.0,1.5,83.2,50.0
+Mickael Nade,Saint-Étienne,Ligue 1,CB,25.0,2306,75.0,1.5,2.0,2.0,83.2,0.0
+Lucas Beraldo,Paris S-G,Ligue 1,CB,20.0,2011,67.2,30.0,25.0,20.0,83.1,-20.0
+Abel,Osasuna,La Liga,CB,23.0,2074,45.2,1.8,4.0,4.5,83.0,12.5
+Antonino Gallo,Lecce,Serie A,CB,24.0,2609,54.5,4.5,4.3,4.0,82.9,-7.0
+Chukwubuikem Ikwuemesi,OH Leuven,Belgian Pro League,ST,23.0,1815,19.7,1.8,2.0,1.5,82.8,-25.0
+Habib Diarra,Strasbourg,Ligue 1,AM,20.0,2352,41.5,18.0,20.0,32.0,82.8,60.0
+Adrien Truffert,Rennes,Ligue 1,FB,22.0,2752,59.2,18.0,15.0,20.0,82.7,33.3
+Geny Catamo,Sporting CP,Primeira Liga,CM,24.0,1938,68.3,10.0,15.0,15.0,82.6,0.0
+Miguel Rodríguez,Utrecht,Eredivisie,AM,22.0,1348,26.4,0.8,4.5,6.5,82.5,44.4
+Tomás Araújo,Benfica,Primeira Liga,CB,23.0,1684,60.7,7.0,32.0,28.0,82.4,-12.5
+Michel Ndary Adopo,Cagliari,Serie A,CM,24.0,2409,36.7,1.0,4.0,6.0,82.4,50.0
+Siebe Van Der Heyden,Gent,Belgian Pro League,CB,27.0,2953,75.1,2.0,2.5,3.0,82.3,20.0
+Daan Heymans,Genk,Belgian Pro League,CM,26.0,2245,82.1,1.5,3.0,4.0,82.2,33.3
+Alejandro Garnacho,Manchester Utd,Premier League,AM,20.0,2199,46.4,45.0,45.0,45.0,82.1,0.0
+Chrislain Matsima,Augsburg,Bundesliga,CB,22.0,2551,61.3,7.0,22.0,22.0,82.0,0.0
+Nicolò Rovella,Lazio,Serie A,CM,22.0,2718,57.5,18.0,30.0,28.0,82.0,-6.7
+Sávio,Manchester City,Premier League,W,20.0,1766,68.5,50.0,50.0,45.0,81.9,-10.0
+Johann Lepenant,Nantes,Ligue 1,CM,21.0,2048,28.3,6.0,6.0,7.0,81.8,16.7
+Sepp van den Berg,Brentford,Premier League,CB,22.0,2586,37.5,12.0,22.0,28.0,81.7,27.3
+Yaser Asprilla,Girona,La Liga,W,20.0,1405,53.3,9.0,15.0,12.0,81.6,-20.0
+Mikkel Duelund,Vejle BK,Superliga,W,28.0,1557,65.6,0.45,0.3,0.4,81.6,33.3
+Mason Greenwood,Marseille,Ligue 1,W,22.0,2804,75.0,25.0,40.0,50.0,81.5,25.0
+Jean Mattéo Bahoya,Eint Frankfurt,Bundesliga,AM,19.0,921,71.4,7.5,17.0,25.0,81.4,47.1
+Maximiliano Araújo,Sporting CP,Primeira Liga,FB,25.0,2212,75.4,7.5,17.0,22.0,81.3,29.4
+Désiré Doué,Paris S-G,Ligue 1,W,19.0,1730,77.8,30.0,90.0,90.0,81.2,0.0
+Ryan Gravenberch,Liverpool,Premier League,CM,22.0,3160,48.0,35.0,75.0,90.0,81.2,20.0
+Stefan Bajcetic,Las Palmas,La Liga,DM,19.0,969,43.9,11.0,9.0,7.0,81.1,-22.2
+Max Rosenfelder,Freiburg,Bundesliga,CB,21.0,1249,39.8,0.5,8.0,8.0,81.0,0.0
+Telmo Arcanjo,Vitória Guimarães,Primeira Liga,CM,24.0,1246,23.5,0.8,3.0,3.0,80.9,0.0
+Aljoscha Kemlein,Union Berlin,Bundesliga,CM,19.0,922,32.1,3.0,7.0,9.0,80.8,28.6
+Jordan Larsson,FC Copenhagen,Superliga,CM,28.0,2281,97.4,2.5,2.5,3.0,80.8,20.0
+Ismaël Doukouré,Strasbourg,Ligue 1,FB,21.0,2639,24.1,10.0,18.0,18.0,80.7,0.0
+Kazeem Olaigbe,Trabzonspor,Super Lig,CM,22.0,1086,32.0,1.5,5.0,5.0,80.6,0.0
+Frederik Ibsen,Brøndby,Superliga,CB,25.0,1230,65.9,2.5,2.5,2.8,80.5,12.0
+Fabio Miretti,Genoa,Serie A,AM,20.0,1677,37.3,15.0,14.0,14.0,80.4,0.0
+Abdukodir Khusanov,Lens,Ligue 1,CB,20.0,975,78.8,2.5,35.0,35.0,80.4,0.0
+Orkun Kökçü,Beşiktaş,Super Lig,CM,24.0,2474,93.0,27.0,30.0,25.0,80.3,-16.7
+Renato Veiga,Juventus,Serie A,CB,21.0,1093,73.7,3.0,25.0,25.0,80.2,0.0
+Sebastian Nanasi,Strasbourg,Ligue 1,AM,22.0,2107,67.3,8.0,18.0,15.0,80.1,-16.7
+Sam Kersten,Heerenveen,Eredivisie,CB,27.0,2350,60.2,0.8,1.0,1.5,80.0,50.0
+Mohamed Ali Cho,Nice,Ligue 1,W,20.0,1621,49.6,10.0,15.0,12.0,80.0,-20.0
+Sael Kumbedi,Lyon,Ligue 1,CB,19.0,951,35.5,7.0,7.0,9.0,79.9,28.6
+Luis Henrique,Marseille,Ligue 1,FB,22.0,2613,50.7,8.0,25.0,23.0,79.8,-8.0
+Dimitris Limnios,Fortuna Sittard,Eredivisie,AM,27.0,2166,54.7,0.9,0.7,0.8,79.7,14.3
+Leopold Querfeld,Union Berlin,Bundesliga,CB,20.0,1747,33.6,5.0,13.0,18.0,79.6,38.5
+Clayton,Rio Ave,Primeira Liga,ST,26.0,1595,82.8,2.5,5.0,8.0,79.6,60.0
+Jamie Gittens,Dortmund,Bundesliga,W,19.0,1776,65.1,28.0,50.0,40.0,79.5,-20.0
+Hugo Larsson,Eint Frankfurt,Bundesliga,CM,20.0,2393,49.0,28.0,40.0,40.0,79.4,0.0
+Yehor Yarmoliuk,Brentford,Premier League,CM,20.0,1450,29.0,10.0,15.0,25.0,79.3,66.7
+Mika Biereth,Monaco,Ligue 1,ST,21.0,1228,91.9,7.0,30.0,22.0,79.2,-26.7
+Stefan Velkov,Vejle BK,Superliga,CB,28.0,1798,56.7,0.5,0.6,0.7,79.2,16.7
+Dylan Vente,Heerenveen,Eredivisie,W,26.0,2123,55.6,0.8,2.0,3.0,79.1,50.0
+Ryan Flamingo,PSV,Eredivisie,CB,22.0,1676,58.1,7.0,20.0,17.0,79.0,-15.0
+Mads Bech Sørensen,Midtjylland,Superliga,CB,26.0,2534,43.0,2.5,5.0,6.0,78.9,20.0
+Arthur Atta,Udinese,Serie A,AM,21.0,1251,30.5,1.0,8.0,15.0,78.9,87.5
+Juan Cruz,Leganés,La Liga,W,24.0,2257,43.4,1.5,5.0,3.0,78.8,-40.0
+Amad Diallo,Manchester Utd,Premier League,AM,22.0,1901,82.9,18.0,45.0,50.0,78.7,11.1
+Kaishu Sano,Mainz 05,Bundesliga,CM,23.0,3043,30.4,1.5,20.0,25.0,78.6,25.0
+Cristian Cásseres Jr.,Toulouse,Ligue 1,CM,24.0,2696,49.7,4.0,6.0,7.0,78.5,16.7
+Maxence Lacroix,Crystal Palace,Premier League,CB,24.0,3116,60.0,20.0,25.0,35.0,78.5,40.0
+Abde Ezzalzouli,Betis,La Liga,W,22.0,1984,57.8,9.0,12.0,20.0,78.4,66.7
+Rodrigo Zalazar,Braga,Primeira Liga,AM,25.0,1940,86.2,12.0,18.0,20.0,78.3,11.1
+Luke Thomas,Leicester City,Premier League,CB,23.0,1110,80.4,6.0,6.0,6.0,78.2,0.0
+Mario Gila,Lazio,Serie A,CB,23.0,2741,61.6,13.0,30.0,30.0,78.1,0.0
+Lesley Ugochukwu,Southampton,Premier League,CM,20.0,1655,32.3,25.0,18.0,25.0,78.1,38.9
+Yann Gboho,Toulouse,Ligue 1,AM,23.0,2333,44.3,4.0,8.0,12.0,78.0,50.0
+Adrian Benedyczak,Kasımpaşa,Super Lig,W,24.0,1155,80.2,6.0,4.5,2.5,77.9,-44.4
+Anthony Elanga,Nott'ham Forest,Premier League,W,22.0,2501,50.9,22.0,42.0,50.0,77.8,19.0
+Malo Gusto,Chelsea,Premier League,CB,21.0,1862,62.6,35.0,35.0,35.0,77.7,0.0
+Gonçalo Inácio,Sporting CP,Primeira Liga,CB,23.0,2502,44.2,45.0,45.0,45.0,77.7,0.0
+Pedro Pereira,Monza,Serie A,CB,26.0,2665,32.2,1.5,1.5,1.2,77.6,-20.0
+Malick Fofana,Lyon,Ligue 1,ST,19.0,1589,41.1,15.0,30.0,30.0,77.5,0.0
+Diogo Calila,Santa Clara,Primeira Liga,FB,26.0,1000,20.3,0.3,1.0,0.5,77.4,-50.0
+Arthur Vermeeren,RB Leipzig,Bundesliga,CM,19.0,1572,46.3,25.0,22.0,28.0,77.3,27.3
+Levent Mercan,Fenerbahçe,Super Lig,CB,24.0,1162,63.7,3.0,2.5,3.5,77.3,40.0
+Benedict Hollerbach,Union Berlin,Bundesliga,W,23.0,2540,46.6,4.0,12.0,10.0,77.2,-16.7
+David Datro Fofana,Fatih Karagümrük,Super Lig,ST,22.0,982,57.1,12.0,6.0,5.0,77.1,-16.7
+Dara O'Shea,Ipswich Town,Premier League,CB,25.0,3122,49.0,7.0,14.0,15.0,77.0,7.1
+Evann Guessand,Nice,Ligue 1,W,23.0,2565,69.3,8.0,25.0,28.0,76.9,12.0
+Rafik Guitane,Estoril,Primeira Liga,AM,26.0,1835,60.3,5.0,4.0,3.5,76.9,-12.5
+Denso Kasius,AZ Alkmaar,Eredivisie,CB,22.0,1219,20.4,2.0,4.0,6.0,76.8,50.0
+Enrico Del Prato,Parma,Serie A,CB,24.0,2947,17.9,4.5,6.5,6.0,76.7,-7.7
+Youssef Chermiti,Rangers,Scottish Premiership,ST,21.0,1973,88.1,9.0,8.0,6.0,76.6,-25.0
+Pape Matar Sarr,Tottenham,Premier League,CM,21.0,1913,59.1,45.0,32.0,35.0,76.5,9.4
+Pedro Amaral,Estoril,Primeira Liga,FB,27.0,1839,23.5,0.7,1.0,1.0,76.5,0.0
+Destiny Udogie,Tottenham,Premier League,CB,21.0,1924,60.3,45.0,40.0,40.0,76.4,0.0
+Ismael Saibari,PSV,Eredivisie,AM,24.0,2136,94.2,16.0,27.0,32.0,76.3,18.5
+Iglesias,Getafe,La Liga,CB,26.0,2888,59.0,2.5,3.5,5.0,76.2,42.9
+Leny Yoro,Manchester Utd,Premier League,CB,18.0,1165,42.3,50.0,55.0,55.0,76.1,0.0
+Kobbie Mainoo,Manchester Utd,Premier League,CM,19.0,1651,36.1,55.0,50.0,40.0,76.1,-20.0
+Evert Linthorst,Go Ahead Eagles,Eredivisie,CM,25.0,1485,50.3,1.2,2.5,1.5,76.0,-40.0
+Pablo Barrios,Atlético Madrid,La Liga,CM,21.0,2330,60.0,25.0,55.0,60.0,75.9,9.1
+Peque,Sevilla,La Liga,AM,21.0,1134,24.7,3.0,3.5,3.5,75.8,0.0
+Sinaly Diomande,Auxerre,Ligue 1,CB,23.0,1945,46.0,4.0,5.0,4.0,75.7,-20.0
+Jovane Cabral,Estrela,Primeira Liga,AM,27.0,1672,45.8,2.5,1.0,0.8,75.7,-20.0
+Dilane Bakwa,Strasbourg,Ligue 1,DM,21.0,2497,25.4,10.0,25.0,32.0,75.6,28.0
+Anass Salah-Eddine,PSV,Eredivisie,CB,23.0,1093,58.8,1.2,8.0,12.0,75.5,50.0
+Maghnes Akliouche,Monaco,Ligue 1,W,22.0,2406,74.3,25.0,45.0,45.0,75.4,0.0
+Sergi Cardona,Villarreal,La Liga,CB,25.0,2945,62.5,6.0,10.0,10.0,75.3,0.0
+Marco Rente,Groningen,Eredivisie,CB,28.0,2264,62.3,0.75,0.8,1.0,75.3,25.0
+Jayden Oosterwolde,Fenerbahçe,Super Lig,CB,24.0,2624,41.3,13.0,13.0,16.0,75.2,23.1
+Aurélien Scheidler,Charleroi,Belgian Pro League,ST,27.0,2923,38.4,1.0,1.8,1.8,75.1,0.0
+Léo Pétrot,Saint-Étienne,Ligue 1,CB,27.0,2634,61.9,1.0,0.9,1.5,75.0,66.7
+Jakub Kiwior,Porto,Primeira Liga,CB,25.0,2215,83.3,30.0,28.0,27.0,74.9,-3.6
+Christopher Wooh,Rennes,Ligue 1,CB,22.0,1456,53.5,6.0,6.0,5.0,74.9,-16.7
+Javi López,Real Sociedad,La Liga,CB,22.0,1936,30.6,7.5,7.5,5.0,74.8,-33.3
+Eduardo Quaresma,Sporting CP,Primeira Liga,CB,23.0,1187,51.6,8.0,18.0,15.0,74.7,-16.7
+Leandro Barreiro Martins,Benfica,Primeira Liga,CM,25.0,1753,80.8,17.0,15.0,15.0,74.6,0.0
+Enzo Fernández,Chelsea,Premier League,CM,23.0,2947,72.0,75.0,75.0,85.0,74.5,13.3
+Obite N'Dicka,Roma,Serie A,CB,24.0,3420,48.4,25.0,30.0,30.0,74.5,0.0
+Romano Schmid,Werder Bremen,Bundesliga,CM,24.0,2834,72.1,10.0,17.0,17.0,74.4,0.0
+Vitor Roque,Betis,La Liga,ST,19.0,1235,45.2,30.0,20.0,35.0,74.3,75.0
+Bradley Barcola,Paris S-G,Ligue 1,ST,21.0,2181,84.4,50.0,70.0,70.0,74.2,0.0
+Arnaud Kalimuendo,Rennes,Ligue 1,W,22.0,2578,46.8,20.0,22.0,25.0,74.1,13.6
+Mattia Felici,Cagliari,Serie A,AM,23.0,925,31.8,0.5,2.8,2.8,74.1,0.0
+Calvin Bassey,Fulham,Premier League,CB,24.0,3074,39.6,16.0,25.0,28.0,74.0,12.0
+Callum Hudson-Odoi,Nott'ham Forest,Premier League,W,23.0,2194,62.4,18.0,25.0,30.0,73.9,20.0
+Rassoul Ndiaye,Le Havre,Ligue 1,CM,22.0,1061,41.8,2.5,2.0,5.0,73.8,150.0
+Antoine Semenyo,Bournemouth,Premier League,ST,24.0,3203,41.6,10.0,40.0,65.0,73.7,62.5
+Yassine Kechta,Le Havre,Ligue 1,AM,22.0,2096,11.1,5.0,5.0,5.0,73.7,0.0
+Hugo Ekitike,Eint Frankfurt,Bundesliga,ST,22.0,2563,79.0,20.0,75.0,85.0,73.6,13.3
+El Bilal Touré,Beşiktaş,Super Lig,AM,23.0,1647,70.0,20.0,15.0,15.0,73.5,0.0
+Fábio Silva,Las Palmas,La Liga,ST,22.0,1866,61.8,11.0,20.0,28.0,73.4,40.0
+Shuto Machino,Holstein Kiel,Bundesliga,W,24.0,1953,60.4,2.0,5.0,7.0,73.3,40.0
+Dango Ouattara,Bournemouth,Premier League,ST,22.0,2005,49.2,20.0,28.0,35.0,73.3,25.0
+Adam Wharton,Crystal Palace,Premier League,CM,20.0,1318,54.7,30.0,45.0,60.0,73.2,33.3
+Kaj Sierhuis,Fortuna Sittard,Eredivisie,ST,27.0,1986,60.4,1.8,1.3,0.8,73.1,-38.5
+Justin Lonwijk,Fortuna Sittard,Eredivisie,CM,25.0,900,47.3,1.0,0.75,0.8,73.0,6.7
+Marvin Pieringer,Heidenheim,Bundesliga,W,24.0,2206,52.4,3.0,5.5,4.5,72.9,-18.2
+Godfried Frimpong,Kasımpaşa,Super Lig,CB,26.0,2194,27.0,1.0,2.0,2.0,72.9,0.0
+Leonardo Lelo,Braga,Primeira Liga,DM,25.0,1839,23.0,3.5,4.0,8.0,72.8,100.0
+Tiago Esgaio,Arouca,Primeira Liga,CB,29.0,2459,36.2,1.0,0.9,0.9,72.7,0.0
+Junior Mwanga,Le Havre,Ligue 1,CM,21.0,952,54.1,7.0,6.0,7.0,72.6,16.7
+Bjorn Meijer,Club Brugge,Belgian Pro League,CB,22.0,1033,34.1,6.0,4.0,3.5,72.5,-12.5
+Dominic Thompson,Kilmarnock,Scottish Premiership,FB,25.0,2641,46.9,0.7,0.45,0.4,72.5,-11.1
+Mohamed Lamine Bayo,Gaziantep FK,Super Lig,ST,27.0,2339,74.2,5.0,2.8,3.0,72.4,7.1
+Jan Paul van Hecke,Brighton,Premier League,CB,24.0,2958,51.1,18.0,32.0,35.0,72.3,9.4
+Samu,Vitória Guimarães,Primeira Liga,CM,29.0,2027,76.8,1.5,1.8,1.5,72.2,-16.7
+Dirk Proper,NEC Nijmegen,Eredivisie,CM,23.0,1048,43.3,6.0,3.0,2.3,72.1,-23.3
+Enric Llansana,Anderlecht,Belgian Pro League,CM,24.0,1710,22.4,0.7,4.0,3.5,72.1,-12.5
+Enzo Barrenechea,Valencia,La Liga,CM,23.0,2191,45.9,7.5,10.0,15.0,72.0,50.0
+Jørgen Strand Larsen,Wolves,Premier League,ST,24.0,2587,71.6,25.0,30.0,40.0,71.9,33.3
+Sergio Gómez,Real Sociedad,La Liga,DM,23.0,2738,35.2,10.0,20.0,15.0,71.8,-25.0
+Becir Omeragic,Montpellier,Ligue 1,CB,22.0,1799,22.5,6.0,4.5,4.0,71.7,-11.1
+Keito Nakamura,Reims,Ligue 1,W,24.0,2649,50.3,9.0,8.0,8.0,71.7,0.0
+Nicolai Remberg,Holstein Kiel,Bundesliga,CM,24.0,2417,19.8,1.8,3.0,5.0,71.6,66.7
+László Bénes,Kayserispor,Super Lig,CM,27.0,2577,58.9,5.0,3.0,3.0,71.5,0.0
+Nadir Zortea,Cagliari,Serie A,FB,25.0,2713,31.2,3.0,5.0,7.5,71.4,50.0
+Mandela Keita,Parma,Serie A,CM,22.0,1826,39.3,13.0,12.0,12.0,71.3,0.0
+Antonio Nusa,RB Leipzig,Bundesliga,DM,19.0,1558,26.9,15.0,28.0,32.0,71.3,14.3
+Ernest Nuamah,Lyon,Ligue 1,W,20.0,1052,59.9,18.0,15.0,12.0,71.2,-20.0
+Sem Steijn,Feyenoord,Eredivisie,CM,23.0,1106,83.7,10.0,16.0,14.0,71.1,-12.5
+Fares Chaïbi,Eint Frankfurt,Bundesliga,AM,21.0,1013,78.1,18.0,9.0,15.0,71.0,66.7
+Angelo Stiller,Stuttgart,Bundesliga,CM,23.0,2741,74.4,20.0,45.0,45.0,70.9,0.0
+Matteo Ruggeri,Atalanta,Serie A,CB,22.0,1751,57.3,20.0,16.0,15.0,70.9,-6.2
+Carlos Martín,Alavés,La Liga,W,22.0,1333,15.2,3.5,2.8,2.5,70.8,-10.7
+Soungoutou Magassa,Monaco,Ligue 1,CM,20.0,1025,43.1,8.0,12.0,17.0,70.7,41.7
+Tim Siersleben,Heidenheim,Bundesliga,CB,24.0,1182,64.3,1.5,2.0,2.5,70.6,25.0
+Adam Hložek,Hoffenheim,Bundesliga,W,22.0,1871,62.6,12.0,18.0,15.0,70.6,-16.7
+Samu Costa,Mallorca,La Liga,CM,23.0,2649,26.5,10.0,15.0,15.0,70.5,0.0
+Moise Kean,Fiorentina,Serie A,ST,24.0,2615,76.7,14.0,50.0,45.0,70.4,-10.0
+Noni Madueke,Chelsea,Premier League,ST,22.0,2033,52.2,28.0,40.0,50.0,70.3,25.0
+Aaron Wan-Bissaka,West Ham,Premier League,CB,26.0,3154,77.1,20.0,24.0,22.0,70.2,-8.3
+Marvin,Las Palmas,La Liga,FB,24.0,1038,49.1,2.0,1.2,1.2,70.2,0.0
+Tyrick Mitchell,Crystal Palace,Premier League,CB,24.0,3092,36.1,25.0,25.0,25.0,70.1,0.0
+Joris Kramer,Go Ahead Eagles,Eredivisie,CB,28.0,3015,31.1,1.2,2.0,1.8,70.0,-10.0
+Lorenz Assignon,Rennes,Ligue 1,FB,24.0,2357,62.1,10.0,9.0,12.0,69.9,33.3
+Jarrad Branthwaite,Everton,Premier League,CB,22.0,2511,38.1,42.0,50.0,45.0,69.8,-10.0
+Valentin Rosier,Leganés,La Liga,CB,27.0,2595,79.3,4.0,3.0,3.0,69.8,0.0
+Flavius Daniliuc,Hellas Verona,Serie A,CB,23.0,1004,56.4,6.0,2.7,3.0,69.7,11.1
+Pep Chavarría,Rayo Vallecano,La Liga,FB,26.0,2585,60.1,2.0,5.0,10.0,69.6,100.0
+Logan Costa,Villarreal,La Liga,CB,23.0,2587,32.8,12.0,18.0,18.0,69.5,0.0
+Antonio Blanco,Alavés,La Liga,CM,24.0,2727,32.8,7.5,10.0,10.0,69.4,0.0
+Miguel Gutiérrez,Girona,La Liga,FB,23.0,2458,56.4,25.0,20.0,17.0,69.4,-15.0
+Pedro Porro,Tottenham,Premier League,CB,24.0,2610,75.8,45.0,38.0,40.0,69.3,5.3
+Melvin Bard,Nice,Ligue 1,FB,23.0,1938,68.3,12.0,15.0,10.0,69.2,-33.3
+Lorenzo Lucca,Udinese,Serie A,ST,23.0,2353,47.8,12.0,22.0,25.0,69.1,13.6
+Federico Baschirotto,Lecce,Serie A,CB,27.0,3420,38.6,6.0,3.6,4.0,69.0,11.1
+Gideon Mensah,Auxerre,Ligue 1,CB,26.0,2280,73.8,2.5,4.0,3.5,69.0,-12.5
+Francisco Conceição,Juventus,Serie A,W,21.0,1340,63.9,22.0,28.0,30.0,68.9,7.1
+Jacob Greaves,Ipswich Town,Premier League,CB,23.0,2205,36.8,15.0,18.0,16.0,68.8,-11.1
+Jesús Areso,Osasuna,La Liga,CB,25.0,3079,42.4,7.5,12.0,10.0,68.7,-16.7
+Mats Köhlert,Brøndby,Superliga,FB,27.0,1573,68.6,2.0,3.5,3.5,68.6,0.0
+Leif Davis,Ipswich Town,Premier League,CB,24.0,2743,27.4,9.0,22.0,20.0,68.6,-9.1
+Copete,Mallorca,La Liga,CB,24.0,1528,50.3,2.8,3.0,4.0,68.5,33.3
+Tiago Tomás,Wolfsburg,Bundesliga,W,22.0,1884,33.7,6.0,12.0,15.0,68.4,25.0
+Lautaro Valenti,Parma,Serie A,CB,25.0,1556,42.3,1.8,1.5,1.5,68.3,0.0
+Jurgen Ekkelenkamp,Udinese,Serie A,CM,24.0,1892,51.4,4.5,7.0,7.0,68.2,0.0
+Hicham Boudaoui,Nice,Ligue 1,CM,24.0,2435,58.3,9.0,15.0,12.0,68.2,-20.0
+André,Wolves,Premier League,CM,23.0,2472,36.4,25.0,28.0,28.0,68.1,0.0
+Florian Wirtz,Leverkusen,Bundesliga,AM,21.0,2351,90.4,130.0,140.0,110.0,68.0,-21.4
+Arne Engels,Celtic,Scottish Premiership,CM,21.0,2011,76.1,9.0,12.0,10.0,67.9,-16.7
+Ramon Hendriks,Stuttgart,Bundesliga,CB,23.0,1154,41.4,0.8,5.0,5.0,67.8,0.0
+Morgan Gibbs-White,Nott'ham Forest,Premier League,CM,24.0,2803,67.9,40.0,50.0,65.0,67.8,30.0
+Elias Achouri,FC Copenhagen,Superliga,AM,26.0,1315,58.8,3.5,3.5,3.5,67.7,0.0
+Antonio Candela,Venezia,Serie A,CB,24.0,1008,46.7,2.3,1.8,0.9,67.6,-50.0
+Nicolas Jackson,Chelsea,Premier League,ST,23.0,2220,69.4,35.0,50.0,45.0,67.5,-10.0
+Jizz Hornkamp,Heracles Almelo,Eredivisie,ST,27.0,1109,83.7,1.0,1.3,1.5,67.4,15.4
+Thibaud Verlinden,OH Leuven,Belgian Pro League,AM,26.0,1455,58.1,1.3,1.7,1.2,67.4,-29.4
+Sebastian Walukiewicz,Torino,Serie A,CB,24.0,1661,42.6,2.5,4.5,4.5,67.3,0.0
+Juanmi Latasa,Valladolid,La Liga,ST,23.0,1398,21.7,2.8,2.0,2.0,67.2,0.0
+João Pedro,Brighton,Premier League,W,22.0,1948,63.5,45.0,50.0,65.0,67.1,30.0
+Abakar Sylla,Strasbourg,Ligue 1,CB,21.0,950,50.1,12.0,10.0,3.0,67.0,-70.0
+Jakub Kamiński,Wolfsburg,Bundesliga,FB,22.0,1130,57.2,6.0,5.0,12.0,67.0,140.0
+Kenneth Taylor,Ajax,Eredivisie,CM,23.0,1277,81.6,15.0,28.0,23.0,66.9,-17.9
+Hugo Siquet,Club Brugge,Belgian Pro League,CB,23.0,1290,33.7,5.0,4.0,4.0,66.8,0.0
+Kiko Bondoso,Moreirense,Primeira Liga,AM,29.0,2044,36.3,0.6,0.8,0.8,66.7,0.0
+Wessel Dammers,Randers,Superliga,CB,30.0,2835,33.8,0.65,0.9,0.9,66.6,0.0
+Nicholas Opoku,Kasımpaşa,Super Lig,CB,27.0,2435,16.2,0.9,1.5,1.5,66.6,0.0
+Damon Mirani,Heracles Almelo,Eredivisie,CB,29.0,2929,19.7,0.55,0.65,0.65,66.5,0.0
+Lazar Samardzic,Atalanta,Serie A,CM,22.0,1169,76.0,20.0,17.0,15.0,66.4,-11.8
+Moritz Broschinski,Bochum,Bundesliga,W,23.0,1390,29.5,3.0,2.0,1.5,66.3,-25.0
+Myron Boadu,Bochum,Bundesliga,ST,23.0,1042,81.9,5.0,7.0,5.0,66.2,-28.6
+Gaby Jean,Lecce,Serie A,CB,24.0,1388,19.2,0.9,2.0,2.0,66.2,0.0
+Giovanni Fabbian,Bologna,Serie A,CM,21.0,1023,43.3,14.0,12.0,10.0,66.1,-16.7
+Vanderson,Monaco,Ligue 1,CB,23.0,2064,71.3,20.0,20.0,20.0,66.0,0.0
+Nick Woltemade,Stuttgart,Bundesliga,W,22.0,1622,67.0,4.0,30.0,70.0,65.9,133.3
+Luke Woolfenden,Ipswich Town,Premier League,CB,25.0,1187,52.0,2.0,2.0,2.0,65.8,0.0
+Amir Richardson,Fiorentina,Serie A,CM,22.0,1024,43.3,6.0,8.5,4.5,65.8,-47.1
+Roberto Navarro,Mallorca,La Liga,AM,22.0,1278,31.3,6.0,6.0,6.0,65.7,0.0
+Vitaliy Mykolenko,Everton,Premier League,CB,25.0,3082,56.3,28.0,28.0,25.0,65.6,-10.7
+James Justin,Leicester City,Premier League,CB,26.0,2912,61.7,15.0,13.0,12.0,65.5,-7.7
+Michael Olise,Bayern Munich,Bundesliga,W,22.0,2334,89.4,55.0,100.0,130.0,65.4,30.0
+Quentin Merlin,Marseille,Ligue 1,CB,22.0,1589,51.5,10.0,15.0,12.0,65.4,-20.0
+Youssef Maziz,OH Leuven,Belgian Pro League,AM,27.0,2092,44.6,1.5,1.3,1.0,65.3,-23.1
+Bryan Zaragoza,Osasuna,La Liga,W,23.0,1836,53.9,12.0,12.0,10.0,65.2,-16.7
+Marc Guéhi,Crystal Palace,Premier League,CB,24.0,3059,43.6,38.0,45.0,55.0,65.1,22.2
+Maximilian Beier,Dortmund,Bundesliga,W,21.0,1591,61.5,30.0,25.0,30.0,65.0,20.0
+Alejandro Balde,Barcelona,La Liga,CB,20.0,2284,15.1,40.0,60.0,60.0,65.0,0.0
+Arthur Theate,Eint Frankfurt,Bundesliga,CB,24.0,2704,71.4,20.0,24.0,24.0,64.9,0.0
+Nasser Djiga,Rangers,Scottish Premiership,CB,22.0,1949,67.3,2.0,10.0,6.0,64.8,-40.0
+David Zec,Holstein Kiel,Bundesliga,CB,24.0,1541,27.7,0.8,2.5,2.5,64.7,0.0
+Jude Bellingham,Real Madrid,La Liga,CM,21.0,2488,79.3,180.0,180.0,160.0,64.6,-11.1
+Miguel,Leganés,La Liga,ST,24.0,1724,17.7,2.5,2.0,2.0,64.6,0.0
+Luca Netz,Gladbach,Bundesliga,CB,21.0,969,42.2,10.0,6.0,6.0,64.5,0.0
+Mauro Júnior,PSV,Eredivisie,FB,26.0,2078,91.8,7.0,12.0,17.0,64.4,41.7
+Nicolas Cozza,Nantes,Ligue 1,FB,25.0,2051,51.7,3.5,3.5,3.0,64.3,-14.3
+Luca Ranieri,Fiorentina,Serie A,CB,25.0,2981,31.0,8.0,12.0,7.0,64.2,-41.7
+Georginio Rutter,Brighton,Premier League,AM,22.0,1656,44.9,18.0,32.0,32.0,64.2,0.0
+Sebastiano Luperto,Cagliari,Serie A,CB,27.0,3240,34.1,3.5,4.0,4.0,64.1,0.0
+Dominik Szoboszlai,Liverpool,Premier League,CM,23.0,2491,70.1,75.0,80.0,85.0,64.0,6.2
+Gianluca Gaetano,Cagliari,Serie A,AM,24.0,1009,77.2,6.0,4.0,4.0,63.9,0.0
+Antonee Robinson,Fulham,Premier League,CB,26.0,3167,73.3,25.0,35.0,30.0,63.8,-14.3
+Nahuel Tenaglia,Alavés,La Liga,CB,28.0,2922,68.2,2.0,3.0,3.0,63.8,0.0
+Saidou Sow,Strasbourg,Ligue 1,CB,22.0,1018,30.7,2.5,6.0,3.0,63.7,-50.0
+Jorge Herrando,Osasuna,La Liga,CB,23.0,1366,38.3,6.0,4.0,3.5,63.6,-12.5
+Anthony Gordon,Newcastle Utd,Premier League,W,23.0,2434,61.7,60.0,65.0,60.0,63.5,-7.7
+Fran Garcia,Real Madrid,La Liga,CB,24.0,2171,69.0,15.0,18.0,15.0,63.4,-16.7
+Anton Stach,Hoffenheim,Bundesliga,DM,25.0,2585,79.7,15.0,14.0,20.0,63.4,42.9
+Adrian Bernabe,Parma,Serie A,CM,23.0,1453,65.0,12.0,15.0,15.0,63.3,0.0
+Jurriën Timber,Arsenal,Premier League,CB,23.0,2417,53.9,38.0,55.0,70.0,63.2,27.3
+James Garner,Everton,Premier League,DM,23.0,1594,61.6,22.0,18.0,25.0,63.1,38.9
+Chris Richards,Crystal Palace,Premier League,CB,24.0,1922,53.2,12.0,14.0,25.0,63.0,78.6
+Mathys Tel,Tottenham,Premier League,ST,19.0,911,24.9,40.0,35.0,30.0,63.0,-14.3
+William Saliba,Arsenal,Premier League,CB,23.0,3039,41.4,80.0,80.0,90.0,62.9,12.5
+Stanley N'Soki,Hoffenheim,Bundesliga,CB,25.0,1308,73.7,2.5,2.5,1.8,62.8,-28.0
+Mory Gbane,Reims,Ligue 1,FB,23.0,1125,34.4,1.5,4.0,4.0,62.7,0.0
+Alexander Isak,Newcastle Utd,Premier League,ST,24.0,2756,86.3,75.0,120.0,120.0,62.6,0.0
+Tiago Djaló,Beşiktaş,Super Lig,CB,25.0,1464,73.0,12.0,8.0,7.0,62.6,-12.5
+Wilfried Singo,Monaco,Ligue 1,CB,23.0,2096,69.2,25.0,25.0,28.0,62.5,12.0
+Rasmus Højlund,Manchester Utd,Premier League,ST,21.0,2004,20.8,65.0,35.0,45.0,62.4,28.6
+Tanner Tessmann,Lyon,Ligue 1,CM,22.0,1234,38.4,7.0,6.0,12.0,62.3,100.0
+Jaka Bijol,Udinese,Serie A,CB,25.0,2963,46.9,15.0,18.0,18.0,62.3,0.0
+Felix Passlack,Bochum,Bundesliga,FB,26.0,2334,38.7,1.8,2.0,1.0,62.2,-50.0
+Rocco Reitz,Gladbach,Bundesliga,CM,22.0,1830,38.3,10.0,15.0,17.0,62.1,13.3
+Eren Dinkçi,Freiburg,Bundesliga,AM,22.0,1196,53.7,12.0,8.0,6.0,62.0,-25.0
+Gabriel Martinelli,Arsenal,Premier League,W,23.0,2290,60.0,70.0,55.0,45.0,61.9,-18.2
+Owen Wijndal,Ajax,Eredivisie,CB,25.0,1350,54.0,5.5,3.5,4.0,61.9,14.3
+Toti Gomes,Wolves,Premier League,CB,25.0,2614,62.7,20.0,28.0,25.0,61.8,-10.7
+Kamaldeen Sulemana,Southampton,Premier League,W,22.0,1402,27.4,13.0,13.0,18.0,61.7,38.5
+Kristjan Asllani,Inter,Serie A,CM,22.0,980,66.3,18.0,13.0,13.0,61.6,0.0
+Gabriel Suazo,Toulouse,Ligue 1,CB,26.0,2163,68.6,3.5,4.0,7.0,61.5,75.0
+Mateo Retegui,Atalanta,Serie A,ST,25.0,2383,89.8,16.0,45.0,40.0,61.5,-11.1
+Yannik Engelhardt,Como,Serie A,DM,23.0,1164,37.8,4.0,6.0,6.0,61.4,0.0
+Cesare Casadei,Torino,Serie A,CM,21.0,1017,32.4,10.0,15.0,14.0,61.3,-6.7
+Bafodé Diakité,Lille,Ligue 1,CB,23.0,2766,28.9,18.0,28.0,35.0,61.2,25.0
+Dodô,Fiorentina,Serie A,CB,25.0,3025,46.4,17.0,24.0,18.0,61.1,-25.0
+Ardian Ismajli,Empoli,Serie A,CB,27.0,2508,68.9,3.0,6.0,6.0,61.1,0.0
+Andrew Hjulsager,Vejle BK,Superliga,CM,30.0,1569,77.7,1.2,0.6,0.5,61.0,-16.7
+Shavy Babicka,Toulouse,Ligue 1,AM,24.0,1186,37.9,2.0,2.5,1.5,60.9,-40.0
+Samuele Birindelli,Monza,Serie A,FB,25.0,1468,51.1,3.5,2.8,2.5,60.8,-10.7
+Dwight McNeil,Everton,Premier League,AM,24.0,1371,92.0,22.0,25.0,20.0,60.7,-20.0
+Andrei Ratiu,Rayo Vallecano,La Liga,CB,26.0,3065,40.1,3.0,12.0,18.0,60.7,50.0
+Gustav Isaksen,Lazio,Serie A,ST,23.0,2210,22.2,12.0,20.0,17.0,60.6,-15.0
+Javi Puado,Espanyol,La Liga,W,26.0,2974,44.3,8.0,10.0,10.0,60.5,0.0
+Sergiño Dest,PSV,Eredivisie,CB,24.0,2199,39.4,22.0,16.0,18.0,60.4,12.5
+Guilherme Schettine,Moreirense,Primeira Liga,ST,29.0,984,84.7,0.7,0.9,1.5,60.3,66.7
+Siebe Horemans,Utrecht,Eredivisie,CB,27.0,1728,62.6,1.2,3.5,4.5,60.3,28.6
+Theo Bair,Auxerre,Ligue 1,ST,24.0,939,35.4,1.0,1.8,1.8,60.2,0.0
+Jake O'Brien,Everton,Premier League,CB,23.0,1571,43.0,12.0,18.0,16.0,60.1,-11.1
+Omar Alderete,Getafe,La Liga,CB,27.0,2971,65.3,5.0,8.0,12.0,60.0,50.0
+Loïc Bade,Sevilla,La Liga,CB,24.0,2686,40.6,14.0,25.0,28.0,59.9,12.0
+Ben Johnson,Ipswich Town,Premier League,FB,24.0,1354,49.6,8.0,8.0,7.0,59.9,-12.5
+Dani de Wit,Utrecht,Eredivisie,AM,27.0,2146,52.4,5.0,2.5,2.5,59.8,0.0
+Anthony Rouault,Stuttgart,Bundesliga,CB,23.0,1212,67.7,7.0,10.0,9.0,59.7,-10.0
+Umut Bozok,Eyüpspor,Super Lig,ST,28.0,2102,50.2,1.8,1.4,1.2,59.6,-14.3
+Benedikt Gimber,Heidenheim,Bundesliga,CB,27.0,2671,55.0,2.8,3.0,2.5,59.5,-16.7
+Anass Zaroury,Lens,Ligue 1,W,23.0,1405,50.7,9.0,8.0,8.0,59.5,0.0
+Camilo,Chapecoense,Serie A (Brazil),CM,27.0,1170,16.0,1.0,1.2,1.2,59.4,0.0
+Junior Adamu,Freiburg,Bundesliga,ST,23.0,1545,25.7,4.0,5.0,5.0,59.3,0.0
+Strahinja Pavlović,Milan,Serie A,CB,23.0,1864,52.3,25.0,18.0,28.0,59.2,55.6
+Sandro Tonali,Newcastle Utd,Premier League,CM,24.0,2630,56.8,38.0,60.0,75.0,59.1,25.0
+Osame Sahraoui,Lille,Ligue 1,W,23.0,1293,66.1,8.5,12.0,10.0,59.1,-16.7
+Domingos André Ribeiro Almeida,Valencia,La Liga,AM,24.0,1977,52.0,15.0,10.0,9.0,59.0,-10.0
+Andrea Cambiaso,Juventus,Serie A,FB,24.0,2221,68.8,25.0,35.0,30.0,58.9,-14.3
+Juan Miranda,Bologna,Serie A,CB,24.0,2277,35.3,9.0,15.0,15.0,58.8,0.0
+Jeremy Doku,Manchester City,Premier League,W,22.0,1516,66.8,65.0,50.0,65.0,58.7,30.0
+Evanilson,Bournemouth,Premier League,ST,24.0,2319,56.9,35.0,35.0,40.0,58.7,14.3
+Dejan Kulusevski,Tottenham,Premier League,AM,24.0,2389,67.5,55.0,50.0,45.0,58.6,-10.0
+Joey Veerman,PSV,Eredivisie,CM,26.0,2364,96.1,40.0,25.0,27.0,58.5,8.0
+Aleksandar Pavlovic,Bayern Munich,Bundesliga,CM,20.0,1451,46.0,30.0,55.0,65.0,58.4,18.2
+Enzo Millot,Stuttgart,Bundesliga,AM,22.0,1843,58.2,30.0,35.0,28.0,58.3,-20.0
+Maximilian Wittek,Bochum,Bundesliga,CB,28.0,2706,56.8,2.0,1.5,1.0,58.3,-33.3
+Takefusa Kubo,Real Sociedad,La Liga,AM,23.0,2372,51.4,50.0,30.0,30.0,58.2,0.0
+Jens Cajuste,Ipswich Town,Premier League,CM,24.0,1959,26.7,10.0,12.0,8.0,58.1,-33.3
+Abdallah Sima,Brest,Ligue 1,W,23.0,1238,50.6,7.5,9.0,4.0,58.0,-55.6
+Axel Tuanzebe,Ipswich Town,Premier League,CB,26.0,1710,49.3,2.2,5.0,5.0,57.9,0.0
+Mert Müldür,Fenerbahçe,Super Lig,CB,26.0,1219,87.7,6.0,6.0,5.0,57.9,-16.7
+Fali Candé,Venezia,Serie A,CB,26.0,1530,60.4,2.5,2.5,3.0,57.8,20.0
+Justin Kluivert,Bournemouth,Premier League,CM,25.0,2340,60.1,14.0,35.0,32.0,57.7,-8.6
+Patrick Wimmer,Wolfsburg,Bundesliga,AM,23.0,1770,56.0,15.0,15.0,15.0,57.6,0.0
+Yacine Adli,Fiorentina,Serie A,CM,24.0,1219,81.2,15.0,11.0,9.0,57.5,-18.2
+Georges Mikautadze,Lyon,Ligue 1,ST,23.0,1449,83.5,20.0,22.0,28.0,57.5,27.3
+Willian Pacho,Paris S-G,Ligue 1,CB,22.0,2132,55.0,35.0,65.0,70.0,57.4,7.7
+Gavi,Barcelona,La Liga,AM,19.0,1085,38.7,90.0,60.0,40.0,57.3,-33.3
+Martin Erlic,Midtjylland,Superliga,CB,27.0,1417,53.8,3.0,4.0,4.0,57.2,0.0
+Iván Martín,Girona,La Liga,CM,25.0,2039,56.1,15.0,6.0,6.0,57.1,0.0
+Tom Krauß,Bochum,Bundesliga,CM,23.0,1077,40.6,4.0,4.0,3.5,57.1,-12.5
+Jack Clarke,Ipswich Town,Premier League,W,23.0,1181,50.3,15.0,15.0,15.0,57.0,0.0
+Diogo Dalot,Manchester Utd,Premier League,CB,25.0,2814,48.7,35.0,30.0,28.0,56.9,-6.7
+Jonathan Burkardt,Mainz 05,Bundesliga,ST,24.0,2109,80.4,12.0,35.0,35.0,56.8,0.0
+Jeong Woo-yeong,Union Berlin,Bundesliga,AM,24.0,1263,53.2,3.5,4.0,3.5,56.7,-12.5
+Berkay Özcan,Fatih Karagümrük,Super Lig,CM,27.0,2368,19.2,4.2,2.3,1.8,56.7,-21.7
+Dan Ndoye,Bologna,Serie A,ST,23.0,2143,42.3,22.0,35.0,40.0,56.6,14.3
+Timo Becker,Holstein Kiel,Bundesliga,CB,27.0,2445,39.6,2.0,1.5,1.5,56.5,0.0
+Frank Magri,Toulouse,Ligue 1,W,24.0,1516,28.1,3.0,3.0,4.0,56.4,33.3
+Sam Beukema,Bologna,Serie A,CB,25.0,3012,37.8,18.0,28.0,28.0,56.3,0.0
+Manu Morlanes,Mallorca,La Liga,CM,25.0,1338,46.5,2.5,2.5,2.4,56.3,-4.0
+Juan Berrocal,Getafe,La Liga,CB,25.0,1063,35.5,1.0,1.5,1.5,56.2,0.0
+Pedro Gonçalves,Sporting CP,Primeira Liga,CM,27.0,1976,98.2,32.0,30.0,30.0,56.1,0.0
+Patrick Osterhage,Freiburg,Bundesliga,CM,24.0,2267,33.3,7.0,10.0,12.0,56.0,20.0
+Benjamin Nygren,Celtic,Scottish Premiership,AM,24.0,2536,69.8,2.0,6.0,6.5,55.9,8.3
+Pelle Clement,Sparta Rotterdam,Eredivisie,CM,29.0,1606,66.3,0.9,0.65,0.65,55.9,0.0
+Yukinari Sugawara,Southampton,Premier League,FB,24.0,1557,43.6,12.0,11.0,7.5,55.8,-31.8
+Kelvin Amian,Nantes,Ligue 1,CB,26.0,2165,35.1,2.5,2.5,2.5,55.7,0.0
+Sandi Lovrić,Udinese,Serie A,CM,26.0,2308,59.6,8.0,8.5,6.0,55.6,-29.4
+Ansgar Knauff,Eint Frankfurt,Bundesliga,DM,22.0,1597,32.3,10.0,15.0,15.0,55.5,0.0
+Jaume Grau,AVS Futebol,Primeira Liga,CM,28.0,1322,10.7,0.7,0.7,0.7,55.5,0.0
+Bryan Gil,Girona,La Liga,W,23.0,1721,41.0,14.0,15.0,12.0,55.4,-20.0
+Ola Aina,Nott'ham Forest,Premier League,CB,27.0,2995,62.1,12.0,22.0,20.0,55.3,-9.1
+Morten Hjulmand,Sporting CP,Primeira Liga,CM,26.0,2323,64.8,40.0,50.0,50.0,55.2,0.0
+Alexander Bernhardsson,Holstein Kiel,Bundesliga,W,25.0,1263,54.1,1.5,3.0,3.0,55.1,0.0
+Woyo Coulibaly,Parma,Serie A,CB,25.0,1084,42.2,2.0,2.0,2.0,55.1,0.0
+Bukayo Saka,Arsenal,Premier League,W,22.0,1729,83.9,140.0,150.0,130.0,55.0,-13.3
+Lee Kang-in,Paris S-G,Ligue 1,W,23.0,1663,72.4,25.0,25.0,25.0,54.9,0.0
+Jamie Leweling,Stuttgart,Bundesliga,AM,23.0,1663,54.9,9.0,20.0,25.0,54.8,25.0
+Andrej Ilic,Union Berlin,Bundesliga,ST,24.0,937,67.8,3.0,4.0,6.0,54.7,50.0
+Jonathan David,Lille,Ligue 1,ST,24.0,2554,72.3,50.0,45.0,35.0,54.7,-22.2
+Ian Maatsen,Aston Villa,Premier League,CB,22.0,1139,54.7,40.0,28.0,25.0,54.6,-10.7
+Jordan Zemura,Udinese,Serie A,CB,24.0,1415,28.2,5.0,4.5,4.0,54.5,-11.1
+Diogo Leite,Union Berlin,Bundesliga,CB,25.0,2546,62.6,15.0,17.0,12.0,54.4,-29.4
+Josha Vagnoman,Stuttgart,Bundesliga,FB,23.0,1834,32.2,10.0,10.0,10.0,54.3,0.0
+Morato,Nott'ham Forest,Premier League,CB,23.0,907,58.0,15.0,14.0,14.0,54.3,0.0
+Karim Adeyemi,Dortmund,Bundesliga,W,22.0,1433,77.1,28.0,45.0,60.0,54.2,33.3
+Simon Adingra,Brighton,Premier League,W,22.0,1097,51.1,30.0,28.0,22.0,54.1,-21.4
+Sorba Thomas,Nantes,Ligue 1,W,24.0,1321,41.1,4.2,3.5,7.0,54.0,100.0
+Alexander Prass,Hoffenheim,Bundesliga,CB,23.0,1566,34.1,12.0,5.0,5.0,54.0,0.0
+Wout Faes,Leicester City,Premier League,CB,26.0,2815,43.8,20.0,15.0,12.0,53.9,-20.0
+Maracás,Moreirense,Primeira Liga,CB,31.0,2590,38.5,1.0,1.0,0.8,53.8,-20.0
+Lewis Cook,Bournemouth,Premier League,DM,27.0,2978,51.0,12.0,15.0,13.0,53.7,-13.3
+Jeremie Frimpong,Leverkusen,Bundesliga,FB,23.0,2314,65.0,50.0,50.0,38.0,53.6,-24.0
+Alessio Zerbin,Venezia,Serie A,CB,25.0,1518,39.2,4.0,4.0,2.2,53.6,-45.0
+Eduardo Camavinga,Real Madrid,La Liga,DM,21.0,1102,80.4,100.0,60.0,50.0,53.5,-16.7
+Danilho Doekhi,Union Berlin,Bundesliga,CB,26.0,3060,54.3,17.0,13.0,13.0,53.4,0.0
+Éderson,Atalanta,Serie A,CM,25.0,2881,63.5,40.0,50.0,40.0,53.3,-20.0
+Mitchel Bakker,Lille,Ligue 1,W,24.0,1139,65.9,6.5,7.0,4.0,53.2,-42.9
+Nikola Milenković,Nott'ham Forest,Premier League,CB,26.0,3330,29.8,15.0,35.0,30.0,53.2,-14.3
+Youri Tielemans,Aston Villa,Premier League,CM,27.0,3026,80.0,25.0,38.0,35.0,53.1,-7.9
+Rodrigo Abascal,Vitória Guimarães,Primeira Liga,CB,31.0,2272,46.2,0.8,0.7,0.6,53.0,-14.3
+Leo Skiri Østigård,Rennes,Ligue 1,CB,24.0,1227,76.3,8.0,10.0,10.0,52.9,0.0
+Leonardo Balerdi,Marseille,Ligue 1,CB,25.0,2273,74.1,20.0,20.0,20.0,52.8,0.0
+Ibrahima Sissoko,Bochum,Bundesliga,CM,26.0,2610,43.0,6.0,6.0,3.0,52.8,-50.0
+Castello Lukeba,RB Leipzig,Bundesliga,CB,21.0,1577,45.7,40.0,40.0,45.0,52.7,12.5
+Noussair Mazraoui,Manchester Utd,Premier League,CB,26.0,2838,55.8,30.0,25.0,22.0,52.6,-12.0
+Valentín Castellanos,Lazio,Serie A,ST,25.0,2384,56.5,15.0,25.0,25.0,52.5,0.0
+Marcus Pedersen,Torino,Serie A,CB,24.0,1362,22.9,5.5,3.0,3.5,52.4,16.7
+Yvan Neyou,Leganés,La Liga,CM,27.0,2312,38.1,2.0,3.0,2.5,52.4,-16.7
+Curtis Jones,Liverpool,Premier League,DM,23.0,1712,52.6,35.0,45.0,40.0,52.3,-11.1
+Erling Haaland,Manchester City,Premier League,ST,24.0,2736,82.2,180.0,180.0,200.0,52.2,11.1
+Flynn Downes,Southampton,Premier League,CM,25.0,2151,28.3,9.0,13.0,12.0,52.1,-7.7
+Marco Brescianini,Atalanta,Serie A,CM,24.0,991,53.2,3.5,8.0,7.5,52.0,-6.2
+Lilian Brassier,Rennes,Ligue 1,CB,24.0,1234,76.5,12.0,10.0,10.0,52.0,0.0
+Billy Gilmour,Napoli,Serie A,CM,23.0,1177,63.4,18.0,20.0,20.0,51.9,0.0
+Cameron Archer,Southampton,Premier League,ST,23.0,1441,18.3,13.0,12.0,10.0,51.8,-16.7
+Christian Pulisic,Milan,Serie A,W,25.0,2478,84.4,40.0,50.0,60.0,51.7,20.0
+Daniel Høegh,Randers,Superliga,CB,34.0,2612,68.6,0.3,0.2,0.15,51.6,-25.0
+Amadou Onana,Aston Villa,Premier League,CM,22.0,1617,38.8,50.0,50.0,42.0,51.6,-16.0
+Gabriel Strefezza,Como,Serie A,W,27.0,2619,49.9,6.0,6.0,7.0,51.5,16.7
+Luis Pérez,Valladolid,La Liga,CB,29.0,2558,56.2,1.6,1.4,1.2,51.4,-14.3
+Ander Barrenetxea,Real Sociedad,La Liga,AM,22.0,1263,40.5,20.0,15.0,20.0,51.3,33.3
+Senne Lynen,Werder Bremen,Bundesliga,CM,25.0,2733,20.2,7.0,9.0,10.0,51.2,11.1
+Wesley Fofana,Chelsea,Premier League,CB,23.0,1172,59.2,25.0,25.0,28.0,51.2,12.0
+Justin Njinmah,Werder Bremen,Bundesliga,W,23.0,952,57.4,9.0,7.0,7.0,51.1,0.0
+Pablo Maffeo,Mallorca,La Liga,CB,27.0,2368,57.8,5.0,5.0,5.0,51.0,0.0
+Tete Morente,Lecce,Serie A,W,27.0,2021,39.2,2.5,2.0,1.8,50.9,-10.0
+Dodi Lukebakio,Sevilla,La Liga,ST,26.0,3092,39.1,12.0,20.0,20.0,50.8,0.0
+Mohamed Amoura,Wolfsburg,Bundesliga,ST,24.0,2467,51.1,16.0,32.0,32.0,50.8,0.0
+Ismaila Sarr,Crystal Palace,Premier League,CM,26.0,2711,50.4,18.0,25.0,35.0,50.7,40.0
+Erhan Mašović,Bochum,Bundesliga,CB,25.0,910,67.7,5.0,2.0,1.5,50.6,-25.0
+Gabriel Gudmundsson,Lille,Ligue 1,CB,25.0,1785,55.4,5.0,7.0,15.0,50.5,114.3
+Jean-Clair Todibo,West Ham,Premier League,CB,24.0,1825,52.9,35.0,25.0,23.0,50.4,-8.0
+Eric Smith,St. Pauli,Bundesliga,FB,27.0,2827,43.4,4.0,5.0,5.0,50.4,0.0
+Pierre Kalulu,Juventus,Serie A,CB,24.0,2337,38.1,20.0,28.0,28.0,50.3,0.0
+Fran Navarro,Braga,Primeira Liga,ST,27.0,1277,62.6,8.0,6.0,4.5,50.2,-25.0
+Manuel Locatelli,Juventus,Serie A,CM,26.0,2822,67.7,28.0,30.0,25.0,50.1,-16.7
+James Bree,Southampton,Premier League,CB,26.0,1075,48.2,2.2,2.5,2.5,50.0,0.0
+Patrick Cutrone,Como,Serie A,ST,26.0,2047,44.7,5.0,6.0,5.0,50.0,-16.7
+Matt O'Riley,Brighton,Premier League,CM,23.0,938,61.2,20.0,22.0,20.0,49.9,-9.1
+Dimitris Giannoulis,Augsburg,Bundesliga,CB,28.0,2650,63.5,2.8,3.0,3.0,49.8,0.0
+Jacob Ramsey,Aston Villa,Premier League,W,23.0,1623,45.4,35.0,32.0,35.0,49.7,9.4
+Marc Cucurella,Chelsea,Premier League,CB,26.0,2988,52.9,30.0,35.0,50.0,49.6,42.9
+Riccardo Calafiori,Arsenal,Premier League,CB,22.0,983,60.3,45.0,35.0,50.0,49.6,42.9
+Pablo Ibáñez,Osasuna,La Liga,CM,25.0,1294,27.9,2.5,2.0,3.0,49.5,50.0
+Yann Aurel Bisseck,Inter,Serie A,CB,23.0,1553,49.8,16.0,35.0,35.0,49.4,0.0
+Bruno Guimarães,Newcastle Utd,Premier League,CM,26.0,3271,72.1,85.0,80.0,75.0,49.3,-6.2
+Facundo Medina,Lens,Ligue 1,CB,25.0,2543,59.2,25.0,25.0,20.0,49.2,-20.0
+Moritz Jenz,Mainz 05,Bundesliga,CB,25.0,1600,59.8,7.5,5.0,5.0,49.2,0.0
+Marcus Tavernier,Bournemouth,Premier League,W,25.0,1939,53.4,20.0,18.0,20.0,49.1,11.1
+Jamal Musiala,Bayern Munich,Bundesliga,CM,21.0,1798,71.8,130.0,140.0,130.0,49.0,-7.1
+Konstantinos Mavropanos,West Ham,Premier League,CB,26.0,2045,70.5,20.0,17.0,15.0,48.9,-11.8
+Tijjani Reijnders,Milan,Serie A,CM,26.0,3128,69.1,30.0,60.0,65.0,48.8,8.3
+Óscar Rodríguez Arnaiz,Leganés,La Liga,AM,26.0,1330,49.1,2.5,2.0,1.8,48.8,-10.0
+Pontus Almqvist,Parma,Serie A,W,25.0,1112,32.9,3.0,2.5,2.0,48.7,-20.0
+Morgan Guilavogui,St. Pauli,Bundesliga,W,26.0,1807,54.6,3.0,4.0,4.0,48.6,0.0
+Marco Friedl,Werder Bremen,Bundesliga,CB,26.0,2161,75.0,7.5,12.0,12.0,48.5,0.0
+Giorgos Kyriakopoulos,Monza,Serie A,CB,28.0,2845,29.7,3.5,2.5,2.0,48.4,-20.0
+Guus Til,PSV,Eredivisie,AM,27.0,2239,70.5,12.0,12.0,15.0,48.4,25.0
+Timothy Weah,Juventus,Serie A,FB,24.0,1638,51.1,12.0,17.0,20.0,48.3,17.6
+Pervis Estupiñán,Brighton,Premier League,CB,26.0,2402,69.5,30.0,30.0,14.0,48.2,-53.3
+Alexis Mac Allister,Liverpool,Premier League,CM,25.0,2599,75.9,75.0,100.0,85.0,48.1,-15.0
+Martín Payero,Udinese,Serie A,CM,25.0,1381,46.5,4.5,5.5,6.0,48.0,9.1
+Sofiane Diop,Nice,Ligue 1,AM,24.0,1064,77.3,12.0,10.0,10.0,48.0,0.0
+Javier Muñoz,Las Palmas,La Liga,DM,29.0,2588,64.1,3.0,2.0,1.5,47.9,-25.0
+Ismail Jakobs,Galatasaray,Super Lig,CB,25.0,1301,38.0,8.0,7.0,6.0,47.8,-14.3
+Oliver Skipp,Leicester City,Premier League,CM,23.0,1129,19.3,15.0,10.0,7.0,47.7,-30.0
+Felix Agu,Werder Bremen,Bundesliga,CB,24.0,1751,23.7,4.0,8.0,8.0,47.6,0.0
+Marco Komenda,Holstein Kiel,Bundesliga,CB,27.0,1307,48.6,0.9,0.8,0.8,47.6,0.0
+Mohamed Elyounoussi,FC Copenhagen,Superliga,AM,30.0,2283,82.9,6.0,5.0,4.5,47.5,-10.0
+Tyler Adams,Bournemouth,Premier League,CM,25.0,1965,45.8,15.0,18.0,25.0,47.4,38.9
+Malang Sarr,Lens,Ligue 1,CB,25.0,1385,56.1,4.0,5.0,10.0,47.3,100.0
+Dani Raba,Leganés,La Liga,W,28.0,1879,73.5,2.2,2.5,2.4,47.2,-4.0
+Thijs Dallinga,Bologna,Serie A,ST,23.0,1154,40.1,18.0,12.0,12.0,47.2,0.0
+Max Kilman,West Ham,Premier League,CB,27.0,3348,45.7,32.0,25.0,22.0,47.1,-12.0
+Julian Chabot,Stuttgart,Bundesliga,CB,26.0,2269,69.1,9.0,12.0,15.0,47.0,25.0
+Frank Onyeka,Augsburg,Bundesliga,CM,26.0,2586,38.1,9.0,7.0,7.0,46.9,0.0
+Kévin Rodrigues,Gaziantep FK,Super Lig,FB,31.0,2284,86.5,1.8,1.3,1.2,46.8,-7.7
+Emil Holm,Bologna,Serie A,CB,24.0,1137,54.4,12.0,8.0,13.0,46.8,62.5
+Felix Nmecha,Dortmund,Bundesliga,CM,23.0,1509,64.6,20.0,28.0,45.0,46.7,60.7
+Julián Álvarez,Atlético Madrid,La Liga,ST,24.0,2509,76.9,90.0,100.0,100.0,46.6,0.0
+Elvis Rexhbeçaj,Augsburg,Bundesliga,CM,26.0,1785,48.3,3.5,3.5,3.5,46.5,0.0
+Matúš Bero,Bochum,Bundesliga,CM,28.0,2565,56.5,3.5,3.0,2.0,46.4,-33.3
+Declan Rice,Arsenal,Premier League,CM,25.0,2825,69.1,120.0,120.0,120.0,46.4,0.0
+Luis Milla,Getafe,La Liga,CM,29.0,2875,61.9,3.5,3.5,3.5,46.3,0.0
+Santiago Bueno,Wolves,Premier League,CB,25.0,1687,29.4,8.0,10.0,10.0,46.2,0.0
+Robin Hack,Gladbach,Bundesliga,W,25.0,2172,43.4,8.0,12.0,12.0,46.1,0.0
+Eberechi Eze,Crystal Palace,Premier League,AM,26.0,2588,80.0,55.0,55.0,65.0,46.0,18.2
+Patrick Mainka,Heidenheim,Bundesliga,CB,29.0,3060,54.0,2.5,3.0,2.5,46.0,-16.7
+Matheusinho,Vitória,Serie A (Brazil),W,28.0,1022,34.4,1.3,1.5,1.5,45.9,0.0
+Catena,Osasuna,La Liga,CB,29.0,3074,47.4,4.0,3.0,2.8,45.8,-6.7
+Zakaria Aboukhlal,Toulouse,Ligue 1,AM,24.0,1901,24.7,10.0,12.0,9.0,45.7,-25.0
+Ohis Felix Uduokhai,Beşiktaş,Super Lig,CB,27.0,1126,89.6,7.0,7.0,5.0,45.7,-28.6
+Kyle Walker-Peters,Southampton,Premier League,CB,27.0,2918,41.5,20.0,15.0,13.0,45.6,-13.3
+Florent Hadergjonaj,Alanyaspor,Super Lig,CM,31.0,2211,91.8,2.0,1.5,1.5,45.5,0.0
+Rony Lopes,Tondela,Primeira Liga,AM,29.0,1031,68.7,2.5,2.0,1.2,45.4,-40.0
+Pedro Chirivella,Nantes,Ligue 1,CM,27.0,2348,55.7,7.0,5.0,5.0,45.3,0.0
+Trent Alexander-Arnold,Liverpool,Premier League,CB,25.0,2365,71.7,70.0,75.0,70.0,45.3,-6.7
+Eray Cömert,Valladolid,La Liga,FB,26.0,1779,26.0,4.0,2.0,2.0,45.2,0.0
+Nikola Moro,Bologna,Serie A,CM,26.0,1208,69.1,5.0,4.5,6.5,45.1,44.4
+Peter Ankersen,Nordsjælland,Superliga,CB,34.0,2558,56.9,0.3,0.2,0.15,45.0,-25.0
+Tommaso Augello,Cagliari,Serie A,CB,29.0,2713,33.7,2.0,1.8,1.2,44.9,-33.3
+Abel Ruiz,Girona,La Liga,ST,24.0,1346,25.9,12.0,4.0,3.0,44.9,-25.0
+Selim Amallah,Valladolid,La Liga,CM,27.0,1376,48.4,1.5,1.6,1.5,44.8,-6.2
+Tomané,AVS Futebol,Primeira Liga,ST,32.0,2011,19.0,0.2,0.2,0.2,44.7,0.0
+Attila Szalai,Kasımpaşa,Super Lig,CB,27.0,1163,46.6,4.0,1.7,2.0,44.6,17.6
+Dušan Vlahović,Juventus,Serie A,ST,24.0,1784,71.3,65.0,35.0,35.0,44.5,0.0
+Thiago Almada,Lyon,Ligue 1,AM,23.0,951,80.9,27.0,25.0,20.0,44.5,-20.0
+Iván Márquez,Fortuna Sittard,Eredivisie,CB,31.0,2501,41.1,0.6,0.6,0.55,44.4,-8.3
+Joe Aribo,Southampton,Premier League,DM,28.0,2013,68.2,5.0,6.0,4.0,44.3,-33.3
+Hauke Wahl,St. Pauli,Bundesliga,CB,30.0,2970,61.4,1.5,1.5,1.5,44.2,0.0
+Martin Ødegaard,Arsenal,Premier League,CM,25.0,2325,80.5,110.0,85.0,75.0,44.1,-11.8
+Eldor Shomurodov,Başakşehir,Super Lig,AM,30.0,2916,70.0,5.0,5.0,5.0,44.1,0.0
+Diego,Leganés,La Liga,ST,24.0,1195,25.4,3.5,8.0,10.0,44.0,25.0
+Frederic Guilbert,Lecce,Serie A,CB,29.0,2435,59.4,4.0,2.5,0.8,43.9,-68.0
+Jens Odgaard,Bologna,Serie A,AM,25.0,1952,21.1,4.5,12.0,15.0,43.8,25.0
+Yan Dhanda,Dundee,Scottish Premiership,CM,26.0,2146,31.5,1.0,0.7,0.5,43.7,-28.6
+Dylan Batubinsika,Saint-Étienne,Ligue 1,CB,28.0,2016,43.6,2.0,1.2,0.7,43.7,-41.7
+Cláudio Winck,Kasımpaşa,Super Lig,CB,31.0,2300,51.0,0.7,0.8,0.8,43.6,0.0
+Beñat Turrientes,Real Sociedad,La Liga,CM,22.0,942,21.7,20.0,10.0,8.0,43.5,-20.0
+Amos Pieper,Werder Bremen,Bundesliga,CB,26.0,1498,57.4,4.0,3.5,4.0,43.4,14.3
+Isak Hien,Atalanta,Serie A,CB,25.0,2327,42.7,20.0,30.0,25.0,43.3,-16.7
+Jan Bednarek,Porto,Primeira Liga,CB,29.0,2678,48.3,11.0,9.0,11.0,43.3,22.2
+Ludovic Blas,Rennes,Ligue 1,AM,26.0,2293,68.1,15.0,18.0,15.0,43.2,-16.7
+Derek Cornelius,Marseille,Ligue 1,CB,26.0,1420,56.9,2.8,5.0,4.0,43.1,-20.0
+Mats Wieffer,Brighton,Premier League,FB,24.0,1015,75.3,30.0,25.0,25.0,43.0,0.0
+Randy Nteka,Rayo Vallecano,La Liga,ST,26.0,1129,27.3,1.5,1.5,1.2,42.9,-20.0
+Douglas,Nantes,Ligue 1,CM,27.0,2307,55.5,6.0,6.0,7.0,42.9,16.7
+Gonçalo Ramos,Paris S-G,Ligue 1,ST,23.0,1066,89.6,50.0,40.0,35.0,42.8,-12.5
+Tuta,Eint Frankfurt,Bundesliga,FB,25.0,2274,39.8,12.0,15.0,12.0,42.7,-20.0
+Angeliño,Roma,Serie A,CB,27.0,3177,28.4,8.0,20.0,17.0,42.6,-15.0
+Nico Williams,Athletic Club,La Liga,ST,22.0,1996,30.1,70.0,70.0,60.0,42.5,-14.3
+Azor Matusiwa,Rennes,Ligue 1,CM,26.0,2078,60.0,12.0,8.0,11.0,42.5,37.5
+Jon Moncayola,Osasuna,La Liga,CM,26.0,2099,38.7,7.0,7.0,7.0,42.4,0.0
+Zeki Çelik,Roma,Serie A,CB,27.0,2256,45.4,6.0,6.0,12.0,42.3,100.0
+Nuno Mendes,Paris S-G,Ligue 1,CB,22.0,1676,51.0,55.0,70.0,75.0,42.2,7.1
+Youssouf Ndayishimiye,Nice,Ligue 1,CB,25.0,1932,46.7,15.0,12.0,8.0,42.1,-33.3
+Emmanuel Gyasi,Empoli,Serie A,FB,30.0,3217,19.7,1.8,1.4,1.0,42.1,-28.6
+Anthony Caci,Mainz 05,Bundesliga,CB,27.0,2684,54.4,7.0,12.0,10.0,42.0,-16.7
+Carles Pérez,Getafe,La Liga,AM,26.0,1431,27.6,2.5,2.0,1.8,41.9,-10.0
+Jean-Philippe Mateta,Crystal Palace,Premier League,ST,27.0,2648,61.8,20.0,30.0,40.0,41.8,33.3
+Merlin Röhl,Freiburg,Bundesliga,AM,22.0,965,25.4,12.0,12.0,16.0,41.7,33.3
+Valentin Gendrey,Hoffenheim,Bundesliga,CB,24.0,1414,27.8,7.0,7.0,7.0,41.7,0.0
+Mathías Olivera,Napoli,Serie A,CB,26.0,2370,50.0,15.0,20.0,18.0,41.6,-10.0
+Yerry Mina,Cagliari,Serie A,CB,29.0,2569,49.9,3.0,3.0,3.0,41.5,0.0
+Martin Valjent,Mallorca,La Liga,CB,28.0,2763,45.3,6.0,6.0,4.5,41.4,-25.0
+Zaidu Sanusi,Porto,Primeira Liga,CB,28.0,996,40.3,3.0,2.0,3.0,41.3,50.0
+Trevoh Chalobah,Crystal Palace,Premier League,CB,25.0,1060,77.6,13.0,25.0,35.0,41.3,40.0
+Matheus Nunes,Manchester City,Premier League,FB,25.0,1674,72.0,50.0,35.0,38.0,41.2,8.6
+Frederico Venâncio,Santa Clara,Primeira Liga,CB,32.0,1732,63.1,0.7,0.6,0.5,41.1,-16.7
+Ko Itakura,Gladbach,Bundesliga,CB,27.0,2790,54.5,12.0,12.0,10.0,41.0,-16.7
+Jarrod Bowen,West Ham,Premier League,W,27.0,2973,60.4,50.0,40.0,35.0,40.9,-12.5
+Niklas Dorsch,Heidenheim,Bundesliga,CM,26.0,1335,54.9,4.0,3.5,3.0,40.9,-14.3
+Saša Lukić,Fulham,Premier League,CM,27.0,2344,44.3,10.0,14.0,12.0,40.8,-14.3
+Aurélio Buta,Reims,Ligue 1,CB,27.0,1970,51.7,5.0,5.0,3.0,40.7,-40.0
+Mats Deijl,Go Ahead Eagles,Eredivisie,CB,28.0,1665,30.1,1.2,2.0,2.0,40.6,0.0
+Borna Sosa,Torino,Serie A,CB,26.0,1181,64.1,7.5,4.5,4.0,40.5,-11.1
+Odilon Kossounou,Atalanta,Serie A,CB,23.0,1125,50.0,35.0,25.0,22.0,40.5,-12.0
+Kingsley Ehizibue,Udinese,Serie A,CB,29.0,2498,39.7,2.2,2.4,2.0,40.4,-16.7
+Adrian Beck,Heidenheim,Bundesliga,AM,27.0,1598,38.2,1.5,2.0,2.0,40.3,0.0
+Nadiem Amiri,Mainz 05,Bundesliga,CM,27.0,2473,70.8,7.0,20.0,17.0,40.2,-15.0
+Derrick Köhn,Werder Bremen,Bundesliga,FB,25.0,1343,41.5,6.0,5.0,4.0,40.1,-20.0
+Nico Schlotterbeck,Dortmund,Bundesliga,CB,24.0,1982,58.7,40.0,40.0,55.0,40.1,37.5
+Samuel Essende,Augsburg,Bundesliga,ST,26.0,1636,42.0,3.5,4.5,3.5,40.0,-22.2
+Ryan Manning,Southampton,Premier League,FB,28.0,1462,57.4,3.0,3.0,2.8,39.9,-6.7
+Unai López,Rayo Vallecano,La Liga,CM,28.0,1707,65.4,3.0,2.5,2.5,39.8,0.0
+Manuel Fuster,Las Palmas,La Liga,W,26.0,1003,31.5,2.4,1.5,1.5,39.7,0.0
+Vitaly Janelt,Brentford,Premier League,CM,26.0,2254,38.0,22.0,20.0,18.0,39.7,-10.0
+Jadon Sancho,Chelsea,Premier League,ST,24.0,1764,23.1,30.0,28.0,20.0,39.6,-28.6
+Ryan Yates,Nott'ham Forest,Premier League,CM,26.0,1915,33.6,12.0,12.0,10.0,39.5,-16.7
+Sam Lammers,Twente,Eredivisie,ST,28.0,1545,60.8,5.0,4.0,3.0,39.4,-25.0
+Gerrit Holtmann,Bochum,Bundesliga,FB,29.0,1136,86.7,1.0,0.7,0.7,39.3,0.0
+Tommaso Pobega,Bologna,Serie A,CM,25.0,1178,52.3,10.0,9.0,9.0,39.3,0.0
+Giacomo Raspadori,Napoli,Serie A,W,24.0,1103,68.2,25.0,25.0,22.0,39.2,-12.0
+András Schäfer,Union Berlin,Bundesliga,CM,25.0,1534,26.6,5.0,5.0,4.5,39.1,-10.0
+Sander Berge,Fulham,Premier League,CM,26.0,2224,42.8,20.0,25.0,25.0,39.0,0.0
+Joshua Zirkzee,Manchester Utd,Premier League,W,23.0,1402,25.2,50.0,30.0,25.0,38.9,-16.7
+Tim Kleindienst,Gladbach,Bundesliga,ST,28.0,2737,74.8,6.0,17.0,12.0,38.9,-29.4
+Pedro Neto,Chelsea,Premier League,ST,24.0,2269,20.6,55.0,50.0,60.0,38.8,20.0
+Maximilian Mittelstädt,Stuttgart,Bundesliga,CB,27.0,2469,82.4,17.0,20.0,18.0,38.7,-10.0
+Maximilian Eggestein,Freiburg,Bundesliga,CM,27.0,2845,35.3,10.0,10.0,10.0,38.6,0.0
+Yangel Herrera,Girona,La Liga,CM,26.0,2257,52.7,25.0,15.0,9.0,38.5,-40.0
+Joe Willock,Newcastle Utd,Premier League,AM,24.0,1086,50.4,30.0,22.0,16.0,38.5,-27.3
+Ezri Konsa,Aston Villa,Premier League,CB,26.0,2936,21.2,35.0,35.0,35.0,38.4,0.0
+Jonas Wind,Wolfsburg,Bundesliga,W,25.0,1966,43.2,20.0,12.0,7.0,38.3,-41.7
+Victor Boniface,Leverkusen,Bundesliga,ST,23.0,1008,76.1,40.0,40.0,12.0,38.2,-70.0
+Léo Duarte,Başakşehir,Super Lig,CB,29.0,2303,31.8,3.0,3.0,2.5,38.1,-16.7
+Alex Iwobi,Fulham,Premier League,W,28.0,2981,63.8,25.0,28.0,25.0,38.1,-10.7
+Roland Sallai,Galatasaray,Super Lig,FB,28.0,2346,57.6,15.0,10.0,10.0,38.0,0.0
+Youssef Aït Bennasser,Kayserispor,Super Lig,DM,29.0,1468,34.8,0.7,1.3,1.0,37.9,-23.1
+Dennis Eckert,Standard Liège,Belgian Pro League,W,28.0,1979,30.2,2.5,2.5,2.0,37.8,-20.0
+Vitinha,Paris S-G,Ligue 1,CM,24.0,2042,66.9,55.0,80.0,110.0,37.7,37.5
+Ademola Lookman,Atalanta,Serie A,AM,26.0,2247,79.4,40.0,60.0,35.0,37.7,-41.7
+Marcus Coco,Nantes,Ligue 1,CB,28.0,951,72.0,1.5,1.2,0.85,37.6,-29.2
+Oihan Sancet,Athletic Club,La Liga,CM,24.0,1620,62.9,35.0,60.0,40.0,37.5,-33.3
+Alex Sola,Getafe,La Liga,AM,25.0,1029,14.8,4.0,2.5,2.0,37.4,-20.0
+Federico Gatti,Juventus,Serie A,CB,26.0,2195,48.6,18.0,24.0,20.0,37.4,-16.7
+Weston McKennie,Juventus,Serie A,DM,25.0,2310,23.9,28.0,22.0,22.0,37.3,0.0
+Alexis Claude-Maurice,Augsburg,Bundesliga,AM,26.0,2109,33.8,3.5,12.0,12.0,37.2,0.0
+Mohammed Salisu,Monaco,Ligue 1,CB,25.0,1023,77.2,15.0,12.0,10.0,37.1,-16.7
+Boubacar Kamara,Aston Villa,Premier League,CM,24.0,1726,31.4,38.0,40.0,40.0,37.0,0.0
+Antonio Sánchez,Mallorca,La Liga,DM,27.0,1395,39.7,2.5,2.5,2.4,37.0,-4.0
+Kaoru Mitoma,Brighton,Premier League,W,27.0,2603,64.7,45.0,40.0,30.0,36.9,-25.0
+Mathias Honsak,Heidenheim,Bundesliga,W,27.0,1181,48.9,1.2,2.0,2.0,36.8,0.0
+Diego Rico,Getafe,La Liga,CB,31.0,2819,58.4,1.5,1.2,1.2,36.7,0.0
+Cody Gakpo,Liverpool,Premier League,ST,25.0,1935,63.1,55.0,70.0,70.0,36.6,0.0
+Sam Morsy,Ipswich Town,Premier League,CM,32.0,2751,40.8,0.9,0.5,0.4,36.6,-20.0
+Kike Pérez,Valladolid,La Liga,CM,27.0,1191,56.9,3.0,2.8,2.2,36.5,-21.4
+Wilfred Ndidi,Leicester City,Premier League,CM,27.0,2324,39.4,16.0,15.0,10.0,36.4,-33.3
+Conor Gallagher,Atlético Madrid,La Liga,CM,24.0,1633,59.5,50.0,40.0,35.0,36.3,-12.5
+Enis Bardhi,Konyaspor,Super Lig,CM,30.0,2052,78.0,6.5,3.0,3.0,36.2,0.0
+Gyrano Kerk,Antwerp,Belgian Pro League,W,29.0,2088,42.1,2.2,3.0,3.0,36.2,0.0
+Atakan Karazor,Stuttgart,Bundesliga,CM,27.0,2618,46.7,12.0,12.0,9.0,36.1,-25.0
+Kristoffer Peterson,Fortuna Sittard,Eredivisie,AM,30.0,1689,34.1,0.6,0.8,0.6,36.0,-25.0
+Edmond Tapsoba,Leverkusen,Bundesliga,CB,25.0,2507,45.7,45.0,35.0,35.0,35.9,0.0
+Ondrej Duda,Hellas Verona,Serie A,CM,29.0,2395,50.6,4.0,3.5,3.2,35.8,-8.6
+Denis Vavro,Wolfsburg,Bundesliga,CB,28.0,2461,56.0,5.0,7.0,7.0,35.8,0.0
+Lewis Ferguson,Bologna,Serie A,CM,24.0,983,58.6,24.0,28.0,20.0,35.7,-28.6
+Andrea Colpani,Fiorentina,Serie A,W,25.0,1432,34.8,18.0,9.5,6.0,35.6,-36.8
+Beto,Everton,Premier League,ST,26.0,1534,63.7,20.0,22.0,20.0,35.5,-9.1
+Pablo Rosario,Nice,Ligue 1,DM,27.0,1775,68.3,8.0,8.0,8.0,35.4,0.0
+Arne Maier,Augsburg,Bundesliga,CM,25.0,938,37.6,5.0,4.0,2.0,35.4,-50.0
+Thilo Kehrer,Monaco,Ligue 1,CB,27.0,2383,61.4,10.0,20.0,18.0,35.3,-10.0
+Mads Roerslev,Brentford,Premier League,CB,25.0,1101,17.9,10.0,6.0,6.0,35.2,0.0
+Fredrik Aursnes,Benfica,Primeira Liga,CM,29.0,2291,59.4,20.0,20.0,17.0,35.1,-15.0
+Florian Grillitsch,Braga,Primeira Liga,CM,29.0,1129,45.5,6.5,2.0,2.0,35.0,0.0
+Amine Gouiri,Marseille,Ligue 1,W,24.0,1048,73.4,25.0,30.0,28.0,35.0,-6.7
+Alessandro Buongiorno,Napoli,Serie A,CB,25.0,1924,58.3,35.0,50.0,45.0,34.9,-10.0
+Jens Stage,Werder Bremen,Bundesliga,CM,27.0,2204,63.1,7.5,14.0,14.0,34.8,0.0
+Edu Expósito,Espanyol,La Liga,CM,27.0,1045,58.5,2.5,3.0,4.0,34.7,33.3
+Domingos Duarte,Getafe,La Liga,CB,29.0,1859,34.0,2.0,0.8,0.8,34.6,0.0
+Răzvan Marin,Cagliari,Serie A,CM,28.0,1406,69.5,3.5,3.5,3.0,34.6,-14.3
+Mathias Pereira Lage,Brest,Ligue 1,W,27.0,1571,35.7,2.5,2.5,3.5,34.5,40.0
+Alessandro Deiola,Cagliari,Serie A,CM,28.0,1432,34.7,1.9,1.6,1.6,34.4,0.0
+Ylber Ramadani,Lecce,Serie A,CM,28.0,1807,35.0,4.0,1.8,1.8,34.3,0.0
+Philipp Sander,Gladbach,Bundesliga,CM,26.0,1400,32.3,3.0,4.0,4.0,34.2,0.0
+Marin Pongračić,Fiorentina,Serie A,CB,26.0,1292,50.8,7.0,10.0,7.5,34.2,-25.0
+Nico Elvedi,Gladbach,Bundesliga,CB,27.0,2135,55.2,10.0,8.0,8.0,34.1,0.0
+Donny van de Beek,Girona,La Liga,CM,27.0,1421,55.0,5.0,5.0,2.0,34.0,-60.0
+Matty Cash,Aston Villa,Premier League,CB,26.0,2070,40.0,28.0,25.0,22.0,33.9,-12.0
+Adama Traoré,Fulham,Premier League,W,28.0,1772,66.4,9.0,9.0,8.0,33.8,-11.1
+Gianluca Mancini,Roma,Serie A,CB,28.0,3143,42.7,25.0,15.0,15.0,33.8,0.0
+Scott McTominay,Napoli,Serie A,CM,27.0,2938,54.2,32.0,50.0,45.0,33.7,-10.0
+Khvicha Kvaratskhelia,Napoli,Serie A,W,23.0,1178,68.5,80.0,90.0,90.0,33.6,0.0
+Igor Zubeldia,Real Sociedad,La Liga,CB,27.0,2269,58.6,22.0,12.0,9.0,33.5,-25.0
+Julian Weigl,Gladbach,Bundesliga,CM,28.0,2881,27.8,6.0,6.0,5.0,33.4,-16.7
+Pierre Højbjerg,Marseille,Ligue 1,CM,28.0,2664,81.2,18.0,20.0,18.0,33.4,-10.0
+Luis Rioja,Valencia,La Liga,AM,30.0,2831,42.9,4.0,2.0,2.0,33.3,0.0
+Lucas Martínez Quarta,River Plate,Primera Division,CB,30.0,1340,74.1,15.0,7.0,4.5,33.2,-35.7
+Samuel Lino,Atlético Madrid,La Liga,DM,24.0,1552,34.0,30.0,22.0,20.0,33.1,-9.1
+Sergi,Leganés,La Liga,CB,32.0,2957,61.2,1.8,0.8,0.7,33.0,-12.5
+Jordan Lotomba,Feyenoord,Eredivisie,CB,26.0,927,37.0,8.0,6.5,5.0,33.0,-23.1
+Keinan Davis,Udinese,Serie A,ST,26.0,1066,24.0,3.0,3.4,4.0,32.9,17.6
+Kristoffer Ajer,Brentford,Premier League,CB,26.0,1438,50.6,15.0,18.0,16.0,32.8,-11.1
+Lucas Paquetá,West Ham,Premier League,AM,26.0,2380,36.0,65.0,28.0,35.0,32.7,25.0
+Reece James,Chelsea,Premier League,FB,24.0,1063,47.6,40.0,30.0,50.0,32.6,66.7
+Ermedin Demirović,Stuttgart,Bundesliga,ST,26.0,1855,77.7,28.0,22.0,22.0,32.6,0.0
+Achraf Hakimi,Paris S-G,Ligue 1,CB,25.0,2066,74.9,60.0,80.0,80.0,32.5,0.0
+Aitor Ruibal,Betis,La Liga,FB,28.0,1313,70.7,3.5,3.5,3.5,32.4,0.0
+Federico Valverde,Real Madrid,La Liga,DM,26.0,3032,67.3,120.0,130.0,120.0,32.3,-7.7
+Rasmus Kristensen,Eint Frankfurt,Bundesliga,CB,27.0,2513,44.2,10.0,14.0,14.0,32.2,0.0
+Julian Ryerson,Dortmund,Bundesliga,CB,26.0,2259,47.3,20.0,20.0,20.0,32.2,0.0
+Harvey Barnes,Newcastle Utd,Premier League,ST,26.0,1755,63.3,35.0,35.0,32.0,32.1,-8.6
+Kristijan Jakić,Augsburg,Bundesliga,CM,27.0,2306,28.7,6.5,6.5,6.0,32.0,-7.7
+Phillip Tietz,Augsburg,Bundesliga,ST,27.0,1686,48.5,5.0,5.0,3.5,31.9,-30.0
+Andre-Frank Zambo Anguissa,Napoli,Serie A,CM,28.0,2852,62.5,27.0,27.0,25.0,31.8,-7.4
+Suat Serdar,Hellas Verona,Serie A,CM,27.0,1376,43.3,5.0,4.5,4.5,31.8,0.0
+Ricardo Horta,Braga,Primeira Liga,AM,30.0,2142,72.3,15.0,12.0,10.0,31.7,-16.7
+Stephy Mavididi,Leicester City,Premier League,ST,26.0,1615,19.2,11.0,10.0,8.0,31.6,-20.0
+Brad Lyons,Kilmarnock,Scottish Premiership,CM,28.0,2037,34.6,0.35,0.35,0.35,31.5,0.0
+Eddie Nketiah,Crystal Palace,Premier League,W,25.0,1034,52.5,30.0,18.0,16.0,31.4,-11.1
+Sean Klaiber,Brøndby,Superliga,CB,31.0,1139,82.0,2.5,1.7,1.5,31.4,-11.8
+Olivier Ntcham,Samsunspor,Super Lig,CM,29.0,1599,42.3,2.8,2.8,2.8,31.3,0.0
+Michael Amir Murillo,Marseille,Ligue 1,CB,28.0,2437,45.8,5.0,10.0,10.0,31.2,0.0
+Ollie Watkins,Aston Villa,Premier League,ST,28.0,2598,78.7,65.0,40.0,30.0,31.1,-25.0
+Mostafa Mohamed,Nantes,Ligue 1,ST,26.0,1252,48.0,10.0,5.0,4.0,31.0,-20.0
+Juan Foyth,Villarreal,La Liga,CB,26.0,1517,57.1,15.0,15.0,15.0,31.0,0.0
+Mauro Arambarri,Getafe,La Liga,CM,28.0,2661,32.0,5.0,12.0,10.0,30.9,-16.7
+Kevin Akpoguma,Hoffenheim,Bundesliga,CB,29.0,2220,49.8,3.0,2.5,2.0,30.8,-20.0
+Riccardo Orsolini,Bologna,Serie A,ST,27.0,1878,75.0,16.0,25.0,25.0,30.7,0.0
+Alphonso Davies,Bayern Munich,Bundesliga,CB,23.0,1560,36.9,50.0,50.0,50.0,30.6,0.0
+Omar Marmoush,Eint Frankfurt,Bundesliga,ST,25.0,1448,87.2,22.0,75.0,65.0,30.6,-13.3
+Kenny Tete,Fulham,Premier League,CB,28.0,1774,73.0,15.0,13.0,11.0,30.5,-15.4
+Antony,Betis,La Liga,ST,24.0,1362,39.1,25.0,35.0,30.0,30.4,-14.3
+Artem Dovbyk,Roma,Serie A,ST,27.0,2418,58.1,35.0,30.0,20.0,30.3,-33.3
+Joachim Andersen,Fulham,Premier League,CB,28.0,2583,59.9,35.0,27.0,25.0,30.2,-7.4
+Marcus Thuram,Inter,Serie A,ST,26.0,2200,73.5,65.0,75.0,60.0,30.2,-20.0
+Isaac Palazón Camacho,Rayo Vallecano,La Liga,AM,29.0,2162,60.7,8.0,3.5,3.0,30.1,-14.3
+Cedric Zesiger,Augsburg,Bundesliga,CB,26.0,1221,47.5,5.0,7.0,5.0,30.0,-28.6
+Keven Schlotterbeck,Augsburg,Bundesliga,CB,27.0,1297,72.7,6.0,6.0,6.0,29.9,0.0
+Chris Führich,Stuttgart,Bundesliga,AM,26.0,1981,51.7,28.0,15.0,10.0,29.8,-33.3
+Alberto Grassi,Empoli,Serie A,CM,29.0,2203,16.6,1.8,1.8,1.8,29.8,0.0
+João Mendes,Kayserispor,Super Lig,CM,30.0,1502,54.1,2.0,2.0,1.5,29.7,-25.0
+Marco Asensio,Fenerbahçe,Super Lig,CM,29.0,1871,99.5,20.0,20.0,15.0,29.6,-25.0
+Victor Osimhen,Galatasaray,Super Lig,ST,26.0,1707,84.7,100.0,70.0,75.0,29.5,7.1
+Mitchell Weiser,Werder Bremen,Bundesliga,FB,30.0,2868,65.8,6.0,5.0,3.5,29.4,-30.0
+Tosin Adarabioyo,Chelsea,Premier League,CB,26.0,1409,49.4,20.0,20.0,20.0,29.4,0.0
+Oliver Burke,Werder Bremen,Bundesliga,ST,27.0,908,58.0,2.0,3.0,4.0,29.3,33.3
+Viktor Tsyhankov,Girona,La Liga,W,26.0,1913,45.0,30.0,18.0,15.0,29.2,-16.7
+Amir Rrahmani,Napoli,Serie A,CB,30.0,3406,57.0,15.0,12.0,12.0,29.1,0.0
+Philip Billing,Midtjylland,Superliga,CM,29.0,1563,63.7,22.0,10.0,7.0,29.1,-30.0
+Stuart Findlay,Hearts,Scottish Premiership,CB,29.0,3026,12.7,0.6,0.45,0.45,29.0,0.0
+Pathé Ciss,Rayo Vallecano,La Liga,DM,30.0,2140,55.3,2.5,2.0,2.0,28.9,0.0
+Lloyd Kelly,Juventus,Serie A,CB,25.0,1013,49.3,18.0,16.0,20.0,28.8,25.0
+Kai Havertz,Arsenal,Premier League,W,25.0,1875,41.9,70.0,65.0,55.0,28.7,-15.4
+M'Bala Nzola,Lens,Ligue 1,ST,27.0,1460,56.4,7.0,6.0,6.0,28.7,0.0
+Phillipp Mwene,Mainz 05,Bundesliga,CB,30.0,2607,33.9,1.8,1.8,1.5,28.6,-16.7
+Luis Díaz,Liverpool,Premier League,ST,27.0,2399,71.8,75.0,70.0,70.0,28.5,0.0
+Ozan Tufan,Trabzonspor,Super Lig,DM,30.0,1432,67.7,2.8,2.2,1.5,28.4,-31.8
+Tanguy Ndombele,Nice,Ligue 1,CM,27.0,1131,72.0,8.0,7.0,3.0,28.3,-57.1
+Ryan Christie,Bournemouth,Premier League,CM,29.0,2117,67.8,12.0,10.0,9.0,28.3,-10.0
+Oliver McBurnie,Las Palmas,La Liga,ST,28.0,1837,27.8,4.5,2.5,2.5,28.2,0.0
+Giovanni Di Lorenzo,Napoli,Serie A,CB,30.0,3330,54.2,15.0,12.0,10.0,28.1,-16.7
+Jerdy Schouten,PSV,Eredivisie,FB,28.0,2373,56.0,28.0,22.0,22.0,28.0,0.0
+Bas Kuipers,Arouca,Primeira Liga,CB,30.0,1348,7.2,1.3,1.2,0.8,27.9,-33.3
+Nicolò Barella,Inter,Serie A,CM,27.0,2456,80.5,80.0,75.0,60.0,27.9,-20.0
+Tammy Abraham,Beşiktaş,Super Lig,ST,27.0,1247,67.2,30.0,15.0,14.0,27.8,-6.7
+Randal Kolo Muani,Juventus,Serie A,ST,25.0,1160,65.2,45.0,30.0,25.0,27.7,-16.7
+James Maddison,Tottenham,Premier League,CM,27.0,1809,85.7,70.0,42.0,30.0,27.6,-28.6
+Arnaud Nordin,Montpellier,Ligue 1,ST,26.0,1166,33.4,8.0,5.0,4.0,27.5,-20.0
+Adrien Thomasson,Lens,Ligue 1,CM,30.0,2615,66.9,5.0,5.0,4.5,27.5,-10.0
+Sergi Darder,Mallorca,La Liga,AM,30.0,2744,52.3,6.0,4.0,3.5,27.4,-12.5
+Exequiel Palacios,Leverkusen,Bundesliga,CM,25.0,1155,88.3,45.0,40.0,30.0,27.3,-25.0
+Moses Simon,Nantes,Ligue 1,W,29.0,2609,70.1,12.0,12.0,7.0,27.2,-41.7
+Bruno Fernandes,Manchester Utd,Premier League,CM,29.0,3018,82.1,70.0,50.0,40.0,27.1,-20.0
+Kevin Mbabu,Midtjylland,Superliga,FB,30.0,1212,66.9,4.0,3.5,3.0,27.1,-14.3
+Mattias Svanberg,Wolfsburg,Bundesliga,CM,25.0,1219,38.7,12.0,12.0,12.0,27.0,0.0
+Adam Masina,Torino,Serie A,CB,30.0,1919,40.2,1.5,1.5,1.4,26.9,-6.7
+Philipp Lienhart,Freiburg,Bundesliga,CB,28.0,2770,45.2,15.0,12.0,12.0,26.8,0.0
+Jamiro Monteiro,Zwolle,Eredivisie,CM,31.0,1269,75.1,2.0,1.0,0.75,26.7,-25.0
+Anuar,Valladolid,La Liga,AM,29.0,1720,9.3,0.9,0.9,0.8,26.7,-11.1
+Cristian Romero,Tottenham,Premier League,CB,26.0,1416,81.3,65.0,50.0,60.0,26.6,20.0
+Nicolás Domínguez,Nott'ham Forest,Premier League,AM,26.0,1963,8.9,17.0,18.0,16.0,26.5,-11.1
+Cucho,Betis,La Liga,ST,25.0,1139,42.1,13.0,18.0,18.0,26.4,0.0
+Dayot Upamecano,Bayern Munich,Bundesliga,CB,25.0,1759,63.5,45.0,50.0,70.0,26.3,40.0
+Teun Koopmeiners,Juventus,Serie A,AM,26.0,1994,50.1,50.0,35.0,28.0,26.3,-20.0
+Marnon Busch,Heidenheim,Bundesliga,FB,29.0,1396,48.2,1.2,1.2,1.2,26.2,0.0
+Tim Skarke,Union Berlin,Bundesliga,W,27.0,1164,31.1,3.0,2.0,1.8,26.1,-10.0
+Denis Zakaria,Monaco,Ligue 1,CM,27.0,2144,68.6,25.0,30.0,25.0,26.0,-16.7
+Edson Álvarez,West Ham,Premier League,CM,26.0,1772,34.8,35.0,25.0,22.0,25.9,-12.0
+Lucas Torró,Osasuna,La Liga,CM,30.0,2957,22.9,4.0,3.0,2.8,25.9,-6.7
+Andreas Pereira,Fulham,Premier League,CM,28.0,2013,60.0,20.0,18.0,15.0,25.8,-16.7
+Lautaro Martínez,Inter,Serie A,ST,26.0,2474,62.7,110.0,95.0,85.0,25.7,-10.5
+Daizen Maeda,Celtic,Scottish Premiership,W,27.0,2833,84.9,7.0,15.0,14.0,25.6,-6.7
+Paul Onuachu,Trabzonspor,Super Lig,ST,31.0,2518,80.0,13.0,6.0,6.0,25.5,0.0
+Niklas Stark,Werder Bremen,Bundesliga,CB,29.0,2106,60.8,5.5,4.0,3.5,25.5,-12.5
+Johan Mojica,Mallorca,La Liga,CB,31.0,2755,42.9,2.2,2.0,1.8,25.4,-10.0
+Vincent Janssen,Antwerp,Belgian Pro League,ST,31.0,3081,45.9,8.0,7.0,5.0,25.3,-28.6
+Jean-Charles Castelletto,Nantes,Ligue 1,FB,29.0,2620,15.6,3.5,3.5,3.2,25.2,-8.6
+Daichi Kamada,Crystal Palace,Premier League,CM,27.0,1564,44.5,18.0,12.0,12.0,25.1,0.0
+Alessandro Bastoni,Inter,Serie A,CB,25.0,2333,32.4,70.0,80.0,80.0,25.1,0.0
+Carlos Augusto,Inter,Serie A,CB,25.0,1625,22.3,22.0,26.0,26.0,25.0,0.0
+Davide Frattesi,Inter,Serie A,CM,24.0,1158,35.3,35.0,35.0,28.0,24.9,-20.0
+Timothy Castagne,Fulham,Premier League,CB,28.0,1649,65.0,17.0,13.0,10.0,24.8,-23.1
+Vitor Carvalho,Braga,Primeira Liga,CB,28.0,1056,9.3,5.0,6.0,4.0,24.7,-33.3
+Alessio Romagnoli,Lazio,Serie A,CB,29.0,2672,42.4,15.0,7.0,7.0,24.7,0.0
+Breel Embolo,Monaco,Ligue 1,W,27.0,1841,48.9,12.0,12.0,12.0,24.6,0.0
+Marius Wolf,Augsburg,Bundesliga,CB,29.0,2144,38.3,3.0,3.0,2.5,24.5,-16.7
+Nathan Tella,Leverkusen,Bundesliga,AM,25.0,1359,40.9,23.0,15.0,15.0,24.4,0.0
+Jack Stephens,Southampton,Premier League,CB,30.0,1389,47.7,2.0,1.5,1.2,24.3,-20.0
+Kerim Mrabti,Mechelen,Belgian Pro League,AM,31.0,2285,43.6,2.2,2.0,1.5,24.3,-25.0
+Federico Dimarco,Inter,Serie A,FB,26.0,2140,47.6,50.0,50.0,50.0,24.2,0.0
+Will Hughes,Crystal Palace,Premier League,CM,29.0,2108,44.0,9.0,7.0,6.0,24.1,-14.3
+Ado Onaiwu,Auxerre,Ligue 1,AM,28.0,957,38.5,1.8,1.5,0.7,24.0,-53.3
+Mario Pašalić,Atalanta,Serie A,CM,29.0,1967,79.1,13.0,10.0,7.0,23.9,-30.0
+Nicolò Casale,Bologna,Serie A,CB,26.0,900,39.2,14.0,6.0,5.0,23.9,-16.7
+Edimilson Fernandes,Brest,Ligue 1,DM,28.0,1105,59.1,3.5,3.0,2.5,23.8,-16.7
+Davinson Sánchez,Galatasaray,Super Lig,CB,29.0,2419,46.8,18.0,20.0,18.0,23.7,-10.0
+Riechedly Bazoer,Konyaspor,Super Lig,FB,28.0,924,34.9,4.0,3.0,2.8,23.6,-6.7
+Thorgan Hazard,Anderlecht,Belgian Pro League,AM,32.0,2714,82.6,5.0,2.5,2.5,23.5,0.0
+Hernani,Parma,Serie A,CM,30.0,1327,68.0,2.0,1.6,1.5,23.5,-6.2
+Harry Winks,Leicester City,Premier League,CM,28.0,1538,51.0,12.0,9.0,7.0,23.4,-22.2
+Dominik Kohr,Mainz 05,Bundesliga,FB,30.0,2295,57.4,3.0,3.5,2.0,23.3,-42.9
+Hidemasa Morita,Sporting CP,Primeira Liga,CM,30.0,1825,58.4,15.0,13.0,9.0,23.2,-30.8
+Jordan Pefok,Tondela,Primeira Liga,ST,29.0,1240,6.0,4.0,3.0,2.0,23.1,-33.3
+Angelo Fulgini,Lens,Ligue 1,AM,27.0,1045,57.2,7.0,5.0,5.0,23.1,0.0
+Paweł Dawidowicz,Hellas Verona,Serie A,FB,29.0,1845,27.3,3.0,2.5,2.0,23.0,-20.0
+Beni Baningime,Hearts,Scottish Premiership,CM,26.0,1740,26.7,1.5,1.5,1.5,22.9,0.0
+Dennis Appiah,Saint-Étienne,Ligue 1,CB,32.0,2128,66.5,1.0,0.8,0.7,22.8,-12.5
+Danilo Cataldi,Fiorentina,Serie A,CM,29.0,1712,51.2,5.5,3.5,3.5,22.7,0.0
+Antonio Raillo,Mallorca,La Liga,CB,32.0,3207,35.7,2.0,1.8,1.5,22.7,-16.7
+Ricardo Esgaio,Fatih Karagümrük,Super Lig,CB,32.0,2179,52.9,3.0,1.5,0.8,22.6,-46.7
+Edon Zhegrova,Lille,Ligue 1,W,25.0,978,58.2,25.0,25.0,20.0,22.5,-20.0
+Serhou Guirassy,Dortmund,Bundesliga,ST,28.0,2598,83.7,40.0,45.0,40.0,22.4,-11.1
+Igor,Brighton,Premier League,CB,26.0,961,44.9,17.0,20.0,15.0,22.3,-25.0
+Cyle Larin,Mallorca,La Liga,ST,29.0,1764,48.1,4.0,3.5,3.5,22.3,0.0
+Guillermo Maripán,Torino,Serie A,CB,30.0,2340,58.2,10.0,4.0,4.0,22.2,0.0
+Joelinton,Newcastle Utd,Premier League,AM,27.0,2393,24.8,40.0,35.0,30.0,22.1,-14.3
+Bojan Miovski,Rangers,Scottish Premiership,ST,26.0,1309,67.4,4.0,2.5,2.5,22.0,0.0
+Stefano Sabelli,Genoa,Serie A,CB,31.0,2058,43.2,1.5,1.4,1.4,21.9,0.0
+Leroy Sané,Galatasaray,Super Lig,CM,29.0,2280,83.6,70.0,32.0,23.0,21.9,-28.1
+Mikel Oyarzabal,Real Sociedad,La Liga,ST,27.0,2250,47.6,45.0,25.0,25.0,21.8,0.0
+Jonathan Tah,Leverkusen,Bundesliga,CB,28.0,2970,51.4,30.0,30.0,30.0,21.7,0.0
+James Tarkowski,Everton,Premier League,CB,31.0,2922,61.8,13.0,9.0,7.0,21.6,-22.2
+Nélson Semedo,Wolves,Premier League,CB,30.0,2886,33.5,12.0,9.0,7.5,21.5,-16.7
+Bernardo,Bochum,Bundesliga,CB,29.0,1782,70.6,5.5,5.5,5.0,21.5,-9.1
+Saúl Ñíguez,Sevilla,La Liga,CM,29.0,1553,61.9,7.5,3.0,2.5,21.4,-16.7
+Dimitri Foulquier,Valencia,La Liga,CB,31.0,2299,46.7,2.5,1.5,1.2,21.3,-20.0
+Joakim Mæhle,Wolfsburg,Bundesliga,CB,27.0,2188,26.0,14.0,14.0,9.0,21.2,-35.7
+Lee Jae-sung,Mainz 05,Bundesliga,CM,31.0,2650,53.3,2.5,2.5,2.0,21.1,-20.0
+Marcos Llorente,Atlético Madrid,La Liga,FB,29.0,2513,77.0,30.0,25.0,22.0,21.1,-12.0
+Hassane Kamara,Udinese,Serie A,CB,30.0,2001,55.4,4.5,3.5,3.0,21.0,-14.3
+Lautaro Gianetti,Antalyaspor,Super Lig,CB,31.0,1800,45.0,2.5,2.0,1.5,20.9,-25.0
+Jack Harrison,Everton,Premier League,ST,27.0,2076,3.8,18.0,14.0,10.0,20.8,-28.6
+Milot Rashica,Beşiktaş,Super Lig,CM,29.0,986,74.9,7.5,6.5,4.0,20.8,-38.5
+Pau Torres,Aston Villa,Premier League,CB,27.0,2020,41.1,45.0,32.0,25.0,20.7,-21.9
+Ben White,Arsenal,Premier League,CB,26.0,1198,64.5,55.0,45.0,30.0,20.6,-33.3
+Kevin Danso,Lens,Ligue 1,CB,25.0,1080,47.4,25.0,25.0,22.0,20.5,-12.0
+Toyosi Olusanya,Aberdeen,Scottish Premiership,W,27.0,1039,44.8,0.5,0.6,0.5,20.4,-16.7
+David Brooks,Bournemouth,Premier League,W,27.0,960,43.5,8.0,10.0,12.0,20.4,20.0
+Lukas Klostermann,RB Leipzig,Bundesliga,CB,28.0,1838,47.3,8.0,8.0,3.5,20.3,-56.2
+Bryan Cristante,Roma,Serie A,CM,29.0,2045,62.5,20.0,7.0,7.0,20.2,0.0
+Jacob Murphy,Newcastle Utd,Premier League,ST,29.0,2360,44.1,15.0,16.0,15.0,20.1,-6.2
+Karol Linetty,Torino,Serie A,CM,29.0,1540,29.5,3.5,1.8,1.5,20.0,-16.7
+Maximilian Arnold,Wolfsburg,Bundesliga,CM,30.0,2356,65.9,7.0,5.0,4.5,20.0,-10.0
+Harry Wilson,Fulham,Premier League,W,27.0,1162,52.3,17.0,15.0,20.0,19.9,33.3
+Dominic Calvert-Lewin,Everton,Premier League,ST,27.0,1609,33.1,22.0,16.0,15.0,19.8,-6.2
+Gonçalo Guedes,Wolves,Premier League,AM,27.0,995,48.0,15.0,11.0,6.0,19.7,-45.5
+Iván Sánchez,Valladolid,La Liga,AM,31.0,1404,53.5,1.0,0.6,0.5,19.6,-16.7
+Aleix García,Leverkusen,Bundesliga,CM,27.0,1455,79.7,25.0,20.0,20.0,19.6,0.0
+Andreas Hanche-Olsen,Mainz 05,Bundesliga,CB,27.0,1284,44.8,9.0,6.0,5.0,19.5,-16.7
+Ali Abdi,Nice,Ligue 1,FB,30.0,1393,71.7,1.5,3.0,2.5,19.4,-16.7
+Thomas Partey,Arsenal,Premier League,DM,31.0,2797,72.2,18.0,14.0,5.0,19.3,-64.3
+Adam Armstrong,Southampton,Premier League,W,27.0,1248,34.3,16.0,12.0,9.0,19.2,-25.0
+Danny da Costa,Mainz 05,Bundesliga,CB,31.0,2006,53.8,1.2,1.5,1.2,19.2,-20.0
+Charalambos Lykogiannis,Bologna,Serie A,CB,30.0,1048,51.8,1.0,1.5,1.5,19.1,0.0
+Chris Cadden,Hibernian,Scottish Premiership,CM,28.0,1148,64.5,0.65,0.6,0.6,19.0,0.0
+Rani Khedira,Union Berlin,Bundesliga,CM,30.0,2723,21.9,5.0,2.5,2.0,18.9,-20.0
+Julian Brandt,Dortmund,Bundesliga,CM,28.0,2303,69.9,40.0,25.0,20.0,18.8,-20.0
+Jefferson Lerma,Crystal Palace,Premier League,DM,29.0,2274,36.8,20.0,10.0,8.0,18.8,-20.0
+Marcos Senesi,Bournemouth,Premier League,CB,27.0,1106,61.1,22.0,22.0,22.0,18.7,0.0
+Alexander Sørloth,Atlético Madrid,La Liga,ST,28.0,1566,90.4,25.0,25.0,20.0,18.6,-20.0
+Chris Wood,Nott'ham Forest,Premier League,ST,32.0,2959,68.0,7.0,10.0,8.0,18.5,-20.0
+Ramy Bensebaini,Dortmund,Bundesliga,CB,29.0,2022,56.1,7.0,7.0,7.0,18.4,0.0
+Emerson Palmieri,West Ham,Premier League,CB,29.0,2113,34.2,12.0,10.0,10.0,18.4,0.0
+Matteo Politano,Napoli,Serie A,W,30.0,2804,44.4,13.0,10.0,8.0,18.3,-20.0
+Joshua Kimmich,Bayern Munich,Bundesliga,CM,29.0,2847,87.0,50.0,45.0,40.0,18.2,-11.1
+Florian Tardieu,Saint-Étienne,Ligue 1,CM,32.0,1252,87.1,1.0,0.6,0.5,18.1,-16.7
+Jeremie Boga,Nice,Ligue 1,AM,27.0,1054,63.0,15.0,10.0,8.0,18.0,-20.0
+Rodrigo Bentancur,Tottenham,Premier League,CM,27.0,1645,43.3,35.0,30.0,27.0,18.0,-10.0
+Kim Min-jae,Bayern Munich,Bundesliga,CB,27.0,2283,54.5,45.0,40.0,25.0,17.9,-37.5
+Nahuel Molina,Atlético Madrid,La Liga,CB,26.0,1590,29.0,28.0,20.0,15.0,17.8,-25.0
+Rúben Dias,Manchester City,Premier League,CB,27.0,2271,40.2,80.0,65.0,60.0,17.7,-7.7
+Ellyes Skhiri,Eint Frankfurt,Bundesliga,CM,29.0,2231,48.2,11.0,7.5,6.0,17.6,-20.0
+José Campaña,Las Palmas,La Liga,CM,31.0,1189,70.1,1.5,0.9,0.75,17.6,-16.7
+Pablo Marí,Monza,Serie A,CB,30.0,1628,55.0,3.5,3.5,2.5,17.5,-28.6
+Lorenzo Pellegrini,Roma,Serie A,CM,28.0,1626,53.7,25.0,9.0,9.0,17.4,0.0
+Mike van der Hoorn,Utrecht,Eredivisie,CB,32.0,2200,22.6,1.2,1.0,0.8,17.3,-20.0
+Leon Bailey,Aston Villa,Premier League,W,26.0,1139,42.1,42.0,28.0,18.0,17.2,-35.7
+Janik Haberer,Union Berlin,Bundesliga,DM,30.0,1696,60.6,3.0,2.5,2.5,17.2,0.0
+Remo Freuler,Bologna,Serie A,CM,32.0,3204,50.3,6.5,5.0,4.0,17.1,-20.0
+Robin Koch,Eint Frankfurt,Bundesliga,CB,28.0,2586,31.2,18.0,18.0,15.0,17.0,-16.7
+Borja Mayoral,Getafe,La Liga,ST,27.0,1114,45.4,15.0,7.5,7.5,16.9,0.0
+Patrick Ciurria,Monza,Serie A,DM,29.0,1111,35.8,4.0,1.5,1.0,16.8,-33.3
+Florian Thauvin,Udinese,Serie A,W,31.0,1956,71.3,3.0,5.0,5.0,16.8,0.0
+Rubén García,Osasuna,La Liga,W,31.0,2413,32.9,2.5,2.0,1.8,16.7,-10.0
+Bernardo Silva,Manchester City,Premier League,AM,29.0,2670,57.6,70.0,38.0,27.0,16.6,-28.9
+Mamadou Sylla,Valladolid,La Liga,W,30.0,1583,26.8,1.5,1.2,1.2,16.5,0.0
+Waldemar Anton,Dortmund,Bundesliga,CB,28.0,1949,66.2,20.0,18.0,18.0,16.4,0.0
+Iñigo Ruiz de Galarreta,Athletic Club,La Liga,CM,30.0,1477,70.4,5.0,3.0,2.5,16.4,-16.7
+Ulisses Garcia,Marseille,Ligue 1,CB,28.0,930,54.6,4.0,5.0,3.0,16.3,-40.0
+Javi Galán,Atlético Madrid,La Liga,CB,29.0,1784,37.5,7.0,4.0,3.5,16.2,-12.5
+Josip Juranović,Union Berlin,Bundesliga,FB,28.0,1159,52.2,7.5,4.0,2.5,16.1,-37.5
+Carlos Soler,West Ham,Premier League,AM,27.0,1409,26.1,20.0,18.0,8.0,16.0,-55.6
+Mattia Zaccagni,Lazio,Serie A,ST,29.0,2686,33.3,20.0,20.0,15.0,16.0,-25.0
+Fabián Ruiz Peña,Paris S-G,Ligue 1,CM,28.0,1923,89.0,35.0,40.0,40.0,15.9,0.0
+Sam Larsson,Fatih Karagümrük,Super Lig,AM,32.0,1555,51.1,1.5,1.1,0.8,15.8,-27.3
+Musa Al-Taamari,Montpellier,Ligue 1,W,27.0,1116,37.6,8.0,6.0,6.0,15.7,0.0
+Yves Bissouma,Tottenham,Premier League,CM,27.0,1408,46.4,35.0,25.0,15.0,15.6,-40.0
+Jonathan Clauss,Nice,Ligue 1,FB,31.0,2303,83.5,12.0,5.0,4.5,15.6,-10.0
+Rodrigo Pinho,Estrela,Primeira Liga,ST,34.0,1190,39.1,0.4,0.25,0.2,15.5,-20.0
+Declan John,St Mirren,Scottish Premiership,DM,30.0,2365,14.4,0.3,0.25,0.25,15.4,0.0
+Dennis Praet,Antwerp,Belgian Pro League,CM,31.0,2520,10.7,4.0,2.5,2.0,15.3,-20.0
+Nélson Oliveira,Vitória Guimarães,Primeira Liga,ST,33.0,1310,18.3,0.5,0.35,0.3,15.2,-14.3
+Omar Mascarell,Mallorca,La Liga,CM,31.0,1992,19.6,1.0,0.9,0.8,15.2,-11.1
+Leandro Trossard,Arsenal,Premier League,ST,29.0,2546,37.0,35.0,22.0,20.0,15.1,-9.1
+Hans Hateboer,Rennes,Ligue 1,CB,30.0,1684,50.0,3.5,2.5,2.0,15.0,-20.0
+Franck Honorat,Gladbach,Bundesliga,ST,27.0,1439,41.0,12.0,12.0,12.0,14.9,0.0
+Anthony Jung,Werder Bremen,Bundesliga,CB,32.0,1898,63.4,1.0,1.0,0.7,14.8,-30.0
+Kenny Lala,Brest,Ligue 1,CB,32.0,2686,52.4,3.0,2.0,1.8,14.8,-10.0
+Dan Burn,Newcastle Utd,Premier League,CB,32.0,3330,32.7,8.0,6.0,5.0,14.7,-16.7
+Adrien Rabiot,Marseille,Ligue 1,CM,29.0,2485,75.1,35.0,25.0,20.0,14.6,-20.0
+Ousmane Dembélé,Paris S-G,Ligue 1,ST,27.0,1730,94.2,60.0,90.0,100.0,14.5,11.1
+Alexandru Maxim,Gaziantep FK,Super Lig,AM,35.0,2680,61.9,1.0,0.5,0.5,14.4,0.0
+John McGinn,Aston Villa,Premier League,AM,29.0,2223,42.3,30.0,16.0,15.0,14.4,-6.2
+Tomáš Souček,West Ham,Premier League,CM,29.0,2567,25.8,30.0,18.0,12.0,14.3,-33.3
+Valentin Rongier,Marseille,Ligue 1,DM,29.0,1562,77.9,12.0,9.0,9.0,14.2,0.0
+Marvin Ducksch,Werder Bremen,Bundesliga,ST,30.0,2418,48.7,9.0,6.0,2.0,14.1,-66.7
+Kevin Stöger,Gladbach,Bundesliga,CM,30.0,1551,74.4,5.0,3.5,3.0,14.0,-14.3
+Ludwig Augustinsson,Anderlecht,Belgian Pro League,CB,31.0,2073,37.7,4.0,3.0,2.0,14.0,-33.3
+Philipp Hofmann,Bochum,Bundesliga,ST,31.0,2277,20.5,1.8,1.0,0.75,13.9,-25.0
+Stanislav Lobotka,Napoli,Serie A,CM,29.0,2636,40.6,28.0,25.0,18.0,13.8,-28.0
+Issa Diop,Fulham,Premier League,CB,27.0,1339,21.2,20.0,14.0,10.0,13.7,-28.6
+Patrik Schick,Leverkusen,Bundesliga,ST,28.0,1684,83.7,22.0,27.0,25.0,13.6,-7.4
+José Luis Gayà,Valencia,La Liga,CB,29.0,1803,67.9,25.0,9.0,5.0,13.6,-44.4
+Arthur Melo,Girona,La Liga,CM,27.0,941,34.6,15.0,5.0,4.0,13.5,-20.0
+Abdoulaye Doucouré,Everton,Premier League,CM,31.0,2564,44.0,10.0,7.0,6.0,13.4,-14.3
+Onur Bulut,Başakşehir,Super Lig,CB,31.0,979,37.3,2.0,0.85,0.7,13.3,-17.6
+Lukas Kübler,Freiburg,Bundesliga,CB,31.0,1842,52.2,2.0,1.5,1.5,13.2,0.0
+Gerson,Cruzeiro,Serie A (Brazil),CM,29.0,1347,29.8,14.0,25.0,18.0,13.2,-28.0
+Mateo Kovačić,Manchester City,Premier League,CM,30.0,2198,71.5,30.0,20.0,15.0,13.1,-25.0
+Marvin Friedrich,Gladbach,Bundesliga,CB,28.0,989,35.6,3.5,3.5,1.8,13.0,-48.6
+Armando Izzo,Monza,Serie A,CB,32.0,2435,35.6,2.5,1.5,1.3,12.9,-13.3
+Thomas Meunier,Lille,Ligue 1,CB,32.0,1928,80.7,2.5,2.0,1.8,12.8,-10.0
+Jeffrey Gouweleeuw,Augsburg,Bundesliga,CB,33.0,2944,50.7,2.0,1.5,1.0,12.8,-33.3
+Mama Samba Baldé,Brest,Ligue 1,ST,28.0,1149,25.1,4.0,4.0,3.5,12.7,-12.5
+Nayef Aguerd,Real Sociedad,La Liga,CB,28.0,1760,60.3,35.0,18.0,22.0,12.6,22.2
+Davy Klaassen,Ajax,Eredivisie,CM,32.0,1781,70.7,4.0,3.5,2.5,12.5,-28.6
+Robin Gosens,Fiorentina,Serie A,CB,30.0,2434,36.6,12.0,8.0,6.0,12.5,-25.0
+Takumi Minamino,Monaco,Ligue 1,AM,29.0,2231,57.2,20.0,15.0,12.0,12.4,-20.0
+Granit Xhaka,Leverkusen,Bundesliga,CM,31.0,2888,75.3,20.0,12.0,10.0,12.3,-16.7
+Conor Coady,Leicester City,Premier League,CB,31.0,1714,32.2,3.0,2.2,1.5,12.2,-31.8
+Fabian Schär,Newcastle Utd,Premier League,CB,32.0,2934,48.0,10.0,7.0,6.0,12.1,-14.3
+Vincenzo Grifo,Freiburg,Bundesliga,W,31.0,2432,72.4,9.0,6.0,5.0,12.1,-16.7
+Matt Doherty,Wolves,Premier League,CB,32.0,2109,40.0,3.0,2.0,1.5,12.0,-25.0
+Denzel Dumfries,Inter,Serie A,FB,28.0,1865,46.5,24.0,35.0,25.0,11.9,-28.6
+Przemysław Frankowski,Lens,Ligue 1,CB,29.0,1387,65.8,9.0,7.0,7.0,11.8,0.0
+Thomas Delaney,FC Copenhagen,Superliga,CM,33.0,1009,70.0,2.5,1.2,0.8,11.7,-33.3
+Junya Ito,Reims,Ligue 1,W,31.0,2690,49.4,8.0,6.0,3.5,11.7,-41.7
+Auston Trusty,Celtic,Scottish Premiership,CB,26.0,2161,19.0,7.0,6.0,5.0,11.6,-16.7
+Ayoze Pérez,Villarreal,La Liga,ST,31.0,1970,83.8,7.0,10.0,6.0,11.5,-40.0
+Lewis Holtby,NAC Breda,Eredivisie,AM,34.0,1927,47.9,0.5,0.5,0.4,11.4,-20.0
+Massadio Haïdara,Kocaelispor,Super Lig,CB,32.0,1813,26.6,2.0,1.5,0.9,11.3,-40.0
+Mohamed Salah,Liverpool,Premier League,ST,32.0,3371,88.6,55.0,50.0,30.0,11.3,-40.0
+Mërgim Vojvoda,Torino,Serie A,CB,29.0,1105,27.6,3.0,3.0,3.0,11.2,0.0
+Idrissa Gana Gueye,Everton,Premier League,CM,34.0,3063,41.8,3.0,1.5,1.0,11.1,-33.3
+James Ward-Prowse,West Ham,Premier League,CM,29.0,1039,69.9,30.0,8.0,6.0,11.0,-25.0
+Miloš Veljković,Werder Bremen,Bundesliga,CB,28.0,1029,24.7,4.5,3.0,2.5,10.9,-16.7
+Matthias Ginter,Freiburg,Bundesliga,CB,30.0,2561,33.8,10.0,7.0,6.0,10.9,-14.3
+Leandro Paredes,Roma,Serie A,CM,30.0,1373,67.4,8.0,5.0,5.0,10.8,0.0
+Eli Dasa,NEC Nijmegen,Eredivisie,CB,32.0,1811,16.9,1.5,1.0,0.8,10.7,-20.0
+Leonardo Bittencourt,Werder Bremen,Bundesliga,CM,30.0,982,59.4,2.5,1.5,1.2,10.6,-20.0
+Luccas Claro,Eyüpspor,Super Lig,CB,33.0,1417,24.7,0.45,0.4,0.3,10.5,-25.0
+Dennis Geiger,Aberdeen,Scottish Premiership,CM,27.0,906,60.9,3.0,2.0,1.5,10.5,-25.0
+Marius Bülter,Hoffenheim,Bundesliga,W,31.0,1729,58.1,2.5,2.5,2.0,10.4,-20.0
+Álex Grimaldo,Leverkusen,Bundesliga,CB,28.0,2636,25.0,45.0,30.0,24.0,10.3,-20.0
+Vedat Muriqi,Mallorca,La Liga,ST,30.0,2058,39.9,12.0,5.0,4.5,10.2,-10.0
+Carlos Vinícius,Grêmio,Serie A (Brazil),ST,31.0,1379,71.4,4.0,3.5,5.0,10.1,42.9
+Ante Budimir,Osasuna,La Liga,ST,33.0,2952,68.3,5.0,5.0,3.0,10.1,-40.0
+Rodrigo De Paul,Atlético Madrid,La Liga,CM,30.0,2106,84.9,30.0,25.0,15.0,10.0,-40.0
+Birger Verstraete,OH Leuven,Belgian Pro League,CM,31.0,1710,10.7,1.8,1.8,1.3,9.9,-27.8
+Thomas Bruns,Heracles Almelo,Eredivisie,CM,33.0,1162,24.2,0.35,0.25,0.25,9.8,0.0
+Konrad Laimer,Bayern Munich,Bundesliga,CB,27.0,1699,37.3,30.0,25.0,32.0,9.7,28.0
+Ivo Pinto,Fortuna Sittard,Eredivisie,CB,35.0,2037,44.2,0.45,0.3,0.25,9.7,-16.7
+Lucas Digne,Aston Villa,Premier League,CB,31.0,2351,43.8,12.0,10.0,8.0,9.6,-20.0
+Takuma Asano,Mallorca,La Liga,W,29.0,1054,24.6,4.0,2.5,1.8,9.5,-28.0
+Manuel Lazzari,Lazio,Serie A,CB,30.0,1406,36.7,4.0,3.5,2.5,9.4,-28.6
+Yannick Gerhardt,Wolfsburg,Bundesliga,DM,30.0,1518,41.0,4.0,2.5,2.0,9.3,-20.0
+Nemanja Gudelj,Sevilla,La Liga,DM,32.0,2493,39.4,3.5,3.0,2.5,9.3,-16.7
+Rodrigo Becão,Kasımpaşa,Super Lig,CB,29.0,1112,15.2,8.0,5.5,3.0,9.2,-45.5
+Niklas Süle,Dortmund,Bundesliga,CB,28.0,1053,53.4,15.0,8.0,5.0,9.1,-37.5
+Stefan Bell,Mainz 05,Bundesliga,CB,32.0,1436,50.0,0.8,0.8,0.6,9.0,-25.0
+Marcus Rashford,Manchester Utd,Premier League,W,26.0,978,34.9,60.0,50.0,40.0,8.9,-20.0
+Mario Lemina,Galatasaray,Super Lig,DM,31.0,1679,57.0,10.0,7.5,6.0,8.9,-20.0
+Darko Brašanac,Leganés,La Liga,CM,32.0,1617,25.0,1.4,0.5,0.4,8.8,-20.0
+Wout Weghorst,Ajax,Eredivisie,ST,32.0,1784,59.7,6.0,4.0,3.5,8.7,-12.5
+Aritz Elustondo,Real Sociedad,La Liga,CB,30.0,1457,31.6,5.0,3.0,1.8,8.6,-40.0
+Serdar Gürler,Eyüpspor,Super Lig,DM,33.0,1281,11.1,0.8,0.15,0.15,8.5,0.0
+Romelu Lukaku,Napoli,Serie A,ST,31.0,2843,61.1,30.0,22.0,15.0,8.5,-31.8
+Djené,Getafe,La Liga,FB,32.0,2548,14.3,2.5,1.8,1.6,8.4,-11.1
+Jean-Daniel Akpa-Akpro,Monza,Serie A,CM,31.0,966,16.8,1.0,0.5,0.5,8.3,0.0
+Christian Günter,Freiburg,Bundesliga,CB,31.0,2314,33.2,5.0,3.5,2.0,8.2,-42.9
+Mikel Merino,Arsenal,Premier League,AM,28.0,1586,40.0,50.0,35.0,30.0,8.1,-14.3
+Wesley Saïd,Lens,Ligue 1,ST,29.0,905,38.2,4.0,3.0,4.0,8.1,33.3
+Leonardo Spinazzola,Napoli,Serie A,FB,31.0,1517,51.5,4.0,3.5,3.5,8.0,0.0
+Raúl Jiménez,Fulham,Premier League,ST,33.0,2494,55.7,5.0,5.0,4.0,7.9,-20.0
+Stephan El Shaarawy,Roma,Serie A,FB,31.0,1098,72.5,5.0,3.5,2.5,7.8,-28.6
+Kalvin Phillips,Ipswich Town,Premier League,CM,28.0,1237,18.9,25.0,12.0,6.0,7.7,-50.0
+Ivan Ordets,Bochum,Bundesliga,CB,32.0,1861,41.8,2.5,1.0,0.75,7.7,-25.0
+Manuel Akanji,Manchester City,Premier League,CB,29.0,2014,33.7,45.0,28.0,22.0,7.6,-21.4
+Ethan Pinnock,Brentford,Premier League,CB,31.0,1913,43.1,12.0,7.0,4.0,7.5,-42.9
+Budu Zivzivadze,Heidenheim,Bundesliga,ST,30.0,958,28.2,0.9,2.0,1.2,7.4,-40.0
+Robert Andrich,Leverkusen,Bundesliga,DM,29.0,1598,46.4,17.0,9.0,7.0,7.3,-22.2
+Benjamin Pavard,Inter,Serie A,CB,28.0,1584,40.2,50.0,25.0,20.0,7.3,-20.0
+Joël Veltman,Brighton,Premier League,CB,32.0,1697,65.6,10.0,4.0,2.5,7.2,-37.5
+Hakan Çalhanoğlu,Inter,Serie A,CM,30.0,1879,81.2,45.0,30.0,22.0,7.1,-26.7
+Milan Škriniar,Fenerbahçe,Super Lig,CB,30.0,2115,20.4,30.0,15.0,11.0,7.0,-26.7
+Alassane Pléa,Gladbach,Bundesliga,AM,31.0,1902,55.3,7.0,5.0,3.0,6.9,-40.0
+Emre Can,Dortmund,Bundesliga,FB,30.0,2105,33.3,10.0,7.0,6.0,6.9,-14.3
+Andrej Kramarić,Hoffenheim,Bundesliga,AM,33.0,2767,61.9,5.0,4.0,3.0,6.8,-25.0
+Aleksandr Golovin,Monaco,Ligue 1,AM,28.0,1153,62.1,30.0,20.0,18.0,6.7,-10.0
+Paulo Dybala,Roma,Serie A,W,30.0,1417,60.1,20.0,8.0,5.0,6.6,-37.5
+Adam Smith,Bournemouth,Premier League,CB,33.0,1590,20.9,1.0,0.75,0.5,6.5,-33.3
+David Neres,Napoli,Serie A,ST,27.0,1283,21.0,25.0,30.0,28.0,6.5,-6.7
+Alberto Moreno,Como,Serie A,CB,32.0,1727,19.2,1.8,1.5,1.0,6.4,-33.3
+Jordan Obita,Hibernian,Scottish Premiership,DM,31.0,1824,19.3,0.4,0.25,0.2,6.3,-20.0
+Jordan Ayew,Leicester City,Premier League,W,32.0,1638,37.3,4.0,2.5,1.8,6.2,-28.0
+Iván Balliu,Rayo Vallecano,La Liga,CB,32.0,1200,58.1,2.0,1.4,1.2,6.1,-14.3
+Jordan Ferri,Montpellier,Ligue 1,CM,32.0,1773,52.0,4.5,2.0,0.5,6.1,-75.0
+Michael Keane,Everton,Premier League,CB,31.0,1049,60.2,6.0,5.0,4.0,6.0,-20.0
+Daley Blind,Girona,La Liga,CB,34.0,2780,44.7,3.0,1.5,1.4,5.9,-6.7
+Kieran Tierney,Celtic,Scottish Premiership,CB,28.0,2503,36.7,12.0,9.0,8.0,5.8,-11.1
+İlkay Gündoğan,Manchester City,Premier League,CM,33.0,2223,67.4,15.0,5.0,3.5,5.7,-30.0
+Giorgos Masouras,Bochum,Bundesliga,W,30.0,1055,35.3,4.0,2.0,1.8,5.7,-10.0
+Oriol Romeu,Girona,La Liga,CM,32.0,1356,41.7,2.0,1.2,0.7,5.6,-41.7
+Cristiano Biraghi,Torino,Serie A,CB,31.0,1158,31.7,3.5,1.8,1.4,5.5,-22.2
+Willi Orban,RB Leipzig,Bundesliga,CB,31.0,2222,45.3,10.0,8.0,6.0,5.4,-25.0
+Danny Welbeck,Brighton,Premier League,ST,33.0,2115,60.8,5.0,5.0,4.0,5.3,-20.0
+Kevin Vogt,Union Berlin,Bundesliga,CB,32.0,1367,44.4,2.0,1.0,0.4,5.3,-60.0
+Serge Gnabry,Bayern Munich,Bundesliga,W,29.0,1242,79.8,40.0,22.0,20.0,5.2,-9.1
+Piotr Zieliński,Inter,Serie A,CM,30.0,980,82.7,22.0,10.0,10.0,5.1,0.0
+Geoffrey Kondogbia,Marseille,Ligue 1,FB,31.0,2020,46.0,12.0,7.0,5.0,5.0,-28.6
+Nick Viergever,Utrecht,Eredivisie,CB,35.0,1750,37.9,0.45,0.4,0.35,4.9,-12.5
+Adri Embarba,Rayo Vallecano,La Liga,W,32.0,1607,24.4,1.8,1.2,1.0,4.9,-16.7
+Álex Moreno,Nott'ham Forest,Premier League,FB,31.0,955,72.3,13.0,7.0,3.5,4.8,-50.0
+Reinildo Mandava,Atlético Madrid,La Liga,CB,30.0,941,56.2,9.0,5.0,5.0,4.7,0.0
+Vladimír Coufal,West Ham,Premier League,CB,31.0,1067,49.5,8.0,5.0,2.7,4.6,-46.0
+Stephen Kingsley,Hearts,Scottish Premiership,FB,31.0,1390,26.8,1.0,0.07,0.07,4.5,0.0
+Fred,Fenerbahçe,Super Lig,CM,32.0,1478,82.5,17.0,10.0,7.0,4.5,-30.0
+Mauro Icardi,Galatasaray,Super Lig,ST,32.0,1327,82.0,17.0,9.0,6.0,4.4,-33.3
+Jesper Karlsson,Aberdeen,Scottish Premiership,AM,27.0,1284,38.8,8.0,4.0,4.0,4.3,0.0
+Virgil van Dijk,Liverpool,Premier League,CB,33.0,3330,51.1,30.0,23.0,18.0,4.2,-21.7
+Ruben Aguilar,Lens,Ligue 1,FB,31.0,1124,61.4,5.0,3.5,3.0,4.2,-14.3
+Eric Dier,Bayern Munich,Bundesliga,CB,30.0,1463,50.6,12.0,8.0,7.0,4.1,-12.5
+Christian Kabasele,Udinese,Serie A,CB,33.0,1161,42.3,1.0,0.7,0.8,4.0,14.3
+Marcel Sabitzer,Dortmund,Bundesliga,CM,30.0,1616,48.0,20.0,8.0,7.0,3.9,-12.5
+Frankie Kent,Hearts,Scottish Premiership,CB,29.0,956,31.3,1.2,0.8,0.5,3.8,-37.5
+Kingsley Coman,Bayern Munich,Bundesliga,ST,28.0,1282,52.9,50.0,30.0,22.0,3.8,-26.7
+Juan Cruz Armada,Osasuna,La Liga,CB,32.0,1492,27.5,2.2,1.5,1.2,3.7,-20.0
+Benjamin André,Lille,Ligue 1,CM,33.0,2692,49.5,8.0,5.0,4.0,3.6,-20.0
+Baptiste Santamaria,Nice,Ligue 1,CM,29.0,927,30.6,10.0,7.0,4.5,3.5,-35.7
+Lewis Dunk,Brighton,Premier League,CB,32.0,2083,31.2,12.0,6.0,4.0,3.4,-33.3
+Rafa Silva,Benfica,Primeira Liga,CM,32.0,917,48.0,14.0,9.0,5.0,3.4,-44.4
+Tyrone Mings,Aston Villa,Premier League,CB,31.0,1120,45.0,13.0,5.0,4.0,3.3,-20.0
+Davide Zappacosta,Atalanta,Serie A,CB,32.0,2067,28.8,6.0,5.0,3.5,3.2,-30.0
+Leon Goretzka,Bayern Munich,Bundesliga,DM,29.0,1325,55.1,30.0,22.0,15.0,3.1,-31.8
+Pavel Kadeřábek,Hoffenheim,Bundesliga,CB,32.0,1576,35.9,3.0,1.7,1.5,3.0,-11.8
+Stefan Savić,Trabzonspor,Super Lig,CB,34.0,1756,25.8,2.5,0.9,0.7,3.0,-22.2
+Stefan de Vrij,Inter,Serie A,CB,32.0,1636,51.9,7.0,5.0,3.5,2.9,-30.0
+Sébastien Haller,Utrecht,Eredivisie,ST,31.0,956,31.8,10.0,3.0,2.0,2.8,-33.3
+Lucas Vázquez,Real Madrid,La Liga,CB,33.0,2189,39.8,4.0,3.0,2.5,2.7,-16.7
+Alexandre Lacazette,Lyon,Ligue 1,ST,33.0,2051,80.8,9.0,6.0,5.0,2.6,-16.7
+Gabriel Paulista,Corinthians,Serie A (Brazil),CB,35.0,1260,31.4,2.0,1.0,0.7,2.6,-30.0
+José Luis Palomino,Cagliari,Serie A,CB,34.0,1081,56.4,0.7,0.7,0.55,2.5,-21.4
+Christian Eriksen,Manchester Utd,Premier League,CM,32.0,1061,58.8,8.0,4.0,3.0,2.4,-25.0
+Jordan Veretout,Lyon,Ligue 1,CM,31.0,1553,41.8,15.0,4.0,3.5,2.3,-12.5
+Kerem Demirbay,Eyüpspor,Super Lig,CM,32.0,1410,10.7,4.8,2.3,1.5,2.2,-34.8
+Guido Rodríguez,West Ham,Premier League,CM,30.0,1149,24.7,20.0,10.0,6.0,2.2,-40.0
+Steven Berghuis,Ajax,Eredivisie,W,33.0,1134,67.5,6.0,3.5,2.5,2.1,-28.6
+Mario Götze,Eint Frankfurt,Bundesliga,AM,32.0,1542,57.7,5.5,4.0,3.5,2.0,-12.5
+Harry Kane,Bayern Munich,Bundesliga,ST,31.0,2381,92.2,100.0,75.0,65.0,1.9,-13.3
+Nicolas Viola,Cagliari,Serie A,W,34.0,1267,35.8,0.8,1.0,0.5,1.8,-50.0
+Pascal Groß,Dortmund,Bundesliga,DM,33.0,2327,52.4,8.0,5.0,3.5,1.8,-30.0
+Koke,Atlético Madrid,La Liga,CM,32.0,1926,47.9,12.0,8.0,7.0,1.7,-12.5
+André Gomes,Lille,Ligue 1,CM,31.0,1276,40.5,10.0,6.0,4.5,1.6,-25.0
+André Ayew,Le Havre,Ligue 1,ST,34.0,1453,32.2,1.0,0.6,0.4,1.5,-33.3
+Florian Sotoca,Lens,Ligue 1,W,33.0,1794,28.3,3.0,2.0,1.5,1.4,-25.0
+Juan Jesus,Napoli,Serie A,CB,33.0,1074,42.1,2.5,1.5,1.5,1.4,0.0
+Son Heung-min,Tottenham,Premier League,ST,32.0,2110,47.0,45.0,20.0,17.0,1.3,-15.0
+Casemiro,Manchester Utd,Premier League,CM,32.0,1494,48.1,20.0,10.0,8.0,1.2,-20.0
+Marquinhos,Paris S-G,Ligue 1,CB,30.0,1725,46.2,50.0,35.0,30.0,1.1,-14.3
+Antoine Griezmann,Atlético Madrid,La Liga,W,33.0,2469,55.5,25.0,18.0,11.0,1.0,-38.9
+Kieran Trippier,Newcastle Utd,Premier League,CB,33.0,1309,49.3,10.0,4.0,2.5,1.0,-37.5
+Wahbi Khazri,Montpellier,Ligue 1,W,33.0,1118,24.6,1.8,1.0,0.6,0.9,-40.0
+Henrikh Mkhitaryan,Inter,Serie A,CM,35.0,2328,66.0,6.0,4.0,3.5,0.8,-12.5
+Kevin De Bruyne,Manchester City,Premier League,AM,33.0,1702,83.7,50.0,20.0,15.0,0.7,-25.0
+Ismaily,Lille,Ligue 1,CB,34.0,904,64.0,1.8,1.2,0.7,0.6,-41.7
+Milan Đurić,Monza,Serie A,ST,34.0,1270,30.9,1.5,1.5,1.0,0.6,-33.3
+Matteo Darmian,Inter,Serie A,CB,34.0,1781,22.4,4.0,2.5,1.5,0.5,-40.0
+Gonzalo Montiel,River Plate,Primera Division,CB,29.0,1259,41.2,10.0,5.0,4.5,0.4,-10.0
+Rémy Cabella,Lille,Ligue 1,W,34.0,1011,66.9,3.5,2.5,1.5,0.3,-40.0
+Craig Dawson,Wolves,Premier League,CB,34.0,971,19.1,2.0,1.5,0.9,0.2,-40.0
+Thomas Müller,Bayern Munich,Bundesliga,AM,34.0,1225,74.3,8.0,6.0,5.0,0.2,-16.7
+Kyle Walker,Manchester City,Premier League,CB,34.0,970,32.2,13.0,4.0,2.5,0.1,-37.5

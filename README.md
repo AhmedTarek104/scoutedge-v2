@@ -1,16 +1,18 @@
 # ScoutEdge v2 — Al Ahly Recruitment Intelligence Platform
 
-A data-driven football recruitment platform built for Al Ahly SC, covering **3,016 players across 13 leagues** with market value intelligence, similarity search, and squad gap analysis.
+A football recruitment platform designed around Al Ahly SC's squad needs, covering **3,025 players across 13 leagues** with market value intelligence, similarity search, and squad gap analysis.
 
 **Live app:** [https://practical-hope-production-87ab.up.railway.app/](https://practical-hope-production-87ab.up.railway.app/)
 
 ---
 
+> Independent portfolio project. Not commissioned by or affiliated with Al Ahly SC.
+
 ## What it does
 
 Al Ahly targets players from feeder leagues (Super Lig, Eredivisie, Primeira Liga, Superliga, Belgian Pro League, Serie A Brazil, Primera Division, Scottish Premiership) and the Big 5. This platform helps their scouting team:
 
-- Discover undervalued players by position, age, league, and budget
+- Find players by position, age, league, and budget
 - Profile any player with radar charts, percentile stats, and market value context
 - Find the 8 most statistically similar players for any target
 - Identify Al Ahly squad gaps and get position-specific recommendations
@@ -19,11 +21,38 @@ Al Ahly targets players from feeder leagues (Super Lig, Eredivisie, Primeira Lig
 
 ---
 
+## Does it find players who gain value?
+
+I tested it like a club would. Using only what was known on 31 July 2025, `src/growth.py` ranks 1,253 players from their 2024/25 season, then checks their Transfermarkt value about six months later.
+
+| Shortlist | Players | Rose 20% or more | Median change |
+|---|---|---|---|
+| All players | 1,253 | 18% | down 6.7% |
+| ScoutEdge's old "Undervalued" label | 512 | 18% | down 6.7% |
+| Highest scouting score | 125 | 20% | down 3.6% |
+| Youngest | 125 | 38% | 0.0% |
+| Age, price, momentum and league | 125 | 50% | up 15.4% |
+| **Growth model** (adds minutes and scouting score) | **125** | **51%** (95% interval 42 to 60%) | **up 20.0%** |
+
+**What I learned**
+
+- The old "Undervalued" label only meant "cheap", and did no better than chance. It is now called "Low price".
+- The growth model's picks were nearly 3 times as likely to rise 20% or more as the average player.
+- Most of the signal is age, price and momentum. The scouting score's extra gain (1.6 points, 95% interval from 4 points worse to 10 better) is too small to prove with one season.
+
+**Limits:** one season; players without a valuation in both periods are left out; Transfermarkt values are estimates, not fees; predictions are tested on players the model did not see, but not on another year.
+
+```bash
+python src/growth.py   # reproduces the table from data/validation/
+```
+
+---
+
 ## Data coverage
 
 | Metric | Value |
 |---|---|
-| Players | 3,016 (deduplicated from 3,090 raw records) |
+| Players | 3,025 (deduplicated from 3,090 raw records) |
 | Leagues | 13 |
 | Seasons | 2024–25 |
 | Market value coverage | 90.3% (real + estimated) |
@@ -45,7 +74,7 @@ Al Ahly targets players from feeder leagues (Super Lig, Eredivisie, Primeira Lig
 | Player Profile | Radar chart, percentile stats, similar players, comparison vs Al Ahly equivalent |
 | Shortlist | Side-by-side comparison of up to 10 saved players |
 | Replacement Finder | Budget-constrained replacement search for any player |
-| Market Intelligence | Value vs performance scatter, undervalued player rankings |
+| Market Intelligence | Value vs performance scatter, best scores under €3m |
 
 ---
 
@@ -94,8 +123,10 @@ src/
   features.py           # Scouting score computation, age-adjusted scoring
   similarity.py         # Cosine similarity engine, position filtering
   squad_analysis.py     # Al Ahly squad gap detection
+  growth.py             # Test of which picks gained value
 data/
   al_ahly_squad.csv     # Current Al Ahly squad (24/25)
+  validation/           # Test data and results
   final/
-    players_final.csv   # 3,090 raw records → 3,016 after dedup, 69 features
+    players_final.csv   # 3,090 raw records → 3,025 after dedup, 69 features
 ```

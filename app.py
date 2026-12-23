@@ -12,6 +12,7 @@ import plotly.graph_objects as go
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 from config import (DATA_FINAL, DATA_PROC, ROOT, TARGET_LEAGUES, SCOUTING_WEIGHTS,
                     EXCLUDED_NATIONALITIES)
+from players import matrices_match, unique_players
 from similarity import build_similarity_matrices, get_similar_players
 
 # ── Data Loading ──────────────────────────────────────────────────────────────
@@ -28,9 +29,7 @@ DF["contract_expiring"]    = DF["contract_expiring"].astype(str).str.lower().isi
 # Deduplicate: where the same player appears at multiple clubs (mid-season transfer),
 # keep the record with the highest adjusted_scouting_score.
 _pre_dedup = len(DF)
-DF = (DF.sort_values("adjusted_scouting_score", ascending=False, na_position="last")
-       .drop_duplicates(subset="player", keep="first")
-       .reset_index(drop=True))
+DF = unique_players(DF)
 if len(DF) < _pre_dedup:
     print(f"  Removed {_pre_dedup - len(DF)} duplicate player records (mid-season transfers)")
 
@@ -85,7 +84,11 @@ if pkl_path.exists():
             warnings.simplefilter("ignore")   # suppress sklearn version mismatch noise
             with open(pkl_path, "rb") as fh:
                 MATRICES = pickle.load(fh)
-        print("  Cached similarity matrices loaded")
+        if matrices_match(MATRICES, DF):
+            print("  Cached similarity matrices loaded")
+        else:
+            print("  Cached similarity matrices are out of date, rebuilding...")
+            MATRICES = None
     except Exception as e:
         print(f"  Cache load failed ({e}), rebuilding...")
         MATRICES = None
@@ -237,9 +240,9 @@ def age_color(age):
     return GREEN
 
 def val_badge_color(status):
-    if status == "Undervalued":
+    if status == "Low price":
         return GREEN
-    if status == "Overvalued":
+    if status == "High price":
         return RED
     return TEXT_MUTED
 

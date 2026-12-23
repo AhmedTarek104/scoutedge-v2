@@ -168,7 +168,8 @@ def compute_scouting_scores(df):
     return df
 
 
-# 4e. Value status
+# 4e. Price level compared with the position median. This is price only: it says nothing about
+# performance or future value. See growth.py for a tested view of who gains value.
 def compute_value_status(df):
     df = df.copy()
     df["market_value_m"] = pd.to_numeric(df["market_value_m"], errors="coerce")
@@ -184,11 +185,11 @@ def compute_value_status(df):
         if pd.isna(mv) or pd.isna(med) or med == 0:
             return "Unknown"
         if mv < med * 0.7:
-            return "Undervalued"
+            return "Low price"
         elif mv > med * 1.5:
-            return "Overvalued"
+            return "High price"
         else:
-            return "Fair Value"
+            return "Typical price"
 
     df["valuation_status"] = df.apply(status, axis=1)
     print("\nValuation status distribution:")
@@ -323,10 +324,10 @@ def run():
     print(sts2[["player","team","league_clean","raw_scouting_score","adjusted_scouting_score",
                 "market_value_m"]].to_string(index=False))
 
-    # TEST 4.8: Top 5 undervalued under 3m
-    uv = df[(df["valuation_status"] == "Undervalued") &
+    # TEST 4.8: Top 5 low-priced players under 3m
+    uv = df[(df["valuation_status"] == "Low price") &
             (df["market_value_m"] <= 3.0)].nlargest(5, "adjusted_scouting_score")
-    print("\nTEST 4.8 Top 5 undervalued players under €3m:")
+    print("\nTEST 4.8 Top 5 low-priced players under €3m:")
     print(uv[["player","team","league_clean","position_group","market_value_m",
                "adjusted_scouting_score","valuation_status"]].to_string(index=False))
 
