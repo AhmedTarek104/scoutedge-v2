@@ -1,4 +1,4 @@
-# ScoutEdge v2 — Al Ahly Recruitment Intelligence Platform
+# ScoutEdge v2: football recruitment tool
 
 A football recruitment platform designed around Al Ahly SC's squad needs, covering **3,025 players across 13 leagues** with market value intelligence, similarity search, and squad gap analysis.
 
@@ -10,7 +10,7 @@ The hosted app is offline. To run it yourself, see [Local setup](#local-setup).
 
 ## What it does
 
-Al Ahly targets players from feeder leagues (Super Lig, Eredivisie, Primeira Liga, Superliga, Belgian Pro League, Serie A Brazil, Primera Division, Scottish Premiership) and the Big 5. This platform helps their scouting team:
+Al Ahly targets players from feeder leagues (Super Lig, Eredivisie, Primeira Liga, Superliga, Belgian Pro League, Serie A Brazil, Primera Division, Scottish Premiership) and the Big 5. This is my own project, not a tool the club uses. It lets you:
 
 - Find players by position, age, league, and budget
 - Profile any player with radar charts, percentile stats, and market value context
