@@ -57,7 +57,6 @@ python src/growth.py   # reproduces the table from data/validation/
 | Seasons | 2024–25 |
 | Market value coverage | 90.3% (real + estimated) |
 | Real Transfermarkt MVs | 63.5% (ID-matched, no name fuzzy matching) |
-| Best MV prediction model | Gradient Boosting R² 0.82 |
 
 **Leagues covered:**
 - Target: Super Lig · Eredivisie · Primeira Liga · Superliga · Belgian Pro League · Serie A (Brazil) · Primera Division · Scottish Premiership
@@ -75,6 +74,14 @@ python src/growth.py   # reproduces the table from data/validation/
 | Shortlist | Side-by-side comparison of up to 10 saved players |
 | Replacement Finder | Budget-constrained replacement search for any player |
 | Market Intelligence | Value vs performance scatter, best scores under €3m |
+
+---
+
+## What is typed in
+
+- **Al Ahly squad file:** last edited on 9 June 2026. Its source was not recorded. The goals, assists and minutes in it are estimates, not official figures.
+- **Starting XI:** my example lineup, not an official team sheet.
+- **League weights:** each score is multiplied by a league weight, from 1.00 for the Big 5 down to 0.72 for the Danish Superliga and the Scottish Premiership. The weights are my own judgement, not taken from data. They are in `src/config.py`.
 
 ---
 
@@ -125,7 +132,7 @@ src/
   squad_analysis.py     # Al Ahly squad gap detection
   growth.py             # Test of which picks gained value
 data/
-  al_ahly_squad.csv     # Current Al Ahly squad (24/25)
+  al_ahly_squad.csv     # Al Ahly squad list, see "What is typed in"
   validation/           # Test data and results
   final/
     players_final.csv   # 3,090 raw records → 3,025 after dedup, 69 features

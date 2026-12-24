@@ -480,7 +480,7 @@ def build_tab1():
     sq = SQUAD
     n_foreign  = int(sq["is_foreign"].sum())
     n_expiring = int(sq["contract_expiring"].sum())
-    n_age_risk = int(sq[sq["position_group"].isin(["CB","FB","DM","CM","W","ST"])]["age"]
+    n_age_risk = int(sq[sq["position_group"] != "GK"]["age"]
                      .apply(lambda a: a >= 30).sum())
     total_val  = sq["market_value_m"].sum()
 
@@ -494,24 +494,27 @@ def build_tab1():
     return html.Div([
         # KPI Strip
         dbc.Row([
-            dbc.Col(kpi_card("Squad Size", len(sq), "registered players"), md=True),
+            dbc.Col(kpi_card("Squad Size", len(sq), "players in the squad file"), md=True),
             dbc.Col(kpi_card("Foreign Players", f"{n_foreign} / 5 slots",
                              "CAF foreign player limit", color=fc_color), md=True),
             dbc.Col(kpi_card("Expiring Contracts", n_expiring,
                              "expire within 12 months",
                              color=AMBER if n_expiring > 0 else GREEN), md=True),
             dbc.Col(kpi_card("Age Risk", n_age_risk,
-                             "outfield starters ≥ 30",
+                             "outfield players aged 30 or over",
                              color=AMBER if n_age_risk > 3 else GREEN), md=True),
             dbc.Col(kpi_card("Squad Value", f"€{total_val:.1f}m",
                              "total market value"), md=True),
         ], className="g-3", style={"marginBottom": "16px"}),
 
+        html.P("Squad file last edited on 9 June 2026. Its source was not recorded.",
+               style={"color": TEXT_MUTED, "fontSize": "12px", "fontFamily": FONT}),
+
         # Formation + Depth
         dbc.Row([
             dbc.Col([
                 html.Div([
-                    html.H5("⚽ Starting XI — 4-3-3", style={**H, "marginBottom": "12px", "fontSize": "15px"}),
+                    html.H5("⚽ My example lineup (4-3-3)", style={**H, "marginBottom": "12px", "fontSize": "15px"}),
                     build_formation_pitch(),
                 ], style=CARD),
             ], md=7),
@@ -1408,10 +1411,12 @@ def _profile_content(player_name, shortlist):
                 tgt_g = pd.to_numeric(r.get("goals"),   errors="coerce")
                 tgt_a = pd.to_numeric(r.get("assists"), errors="coerce")
                 tgt_str = _stats_str(tgt_g, tgt_a)
-                # Al Ahly: show their 24/25 stats from squad CSV
+                # Al Ahly: the squad file holds estimates, so say so
                 ah_g = pd.to_numeric(ahly_p.get("goals_2425"),   errors="coerce")
                 ah_a = pd.to_numeric(ahly_p.get("assists_2425"), errors="coerce")
                 ahly_str = _stats_str(ah_g, ah_a)
+                if ahly_str != "–":
+                    ahly_str = f"~{ahly_str} est."
             else:
                 tgt_str  = str(int(tgt_val))  if pd.notna(tgt_val)  else "–"
                 ahly_str = str(int(ahly_val)) if pd.notna(ahly_val) else "–"

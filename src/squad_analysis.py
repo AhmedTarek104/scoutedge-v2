@@ -65,7 +65,7 @@ def analyze_squad(squad_df=None, db_df=None):
         pos_players = squad_df[squad_df["position_group"] == pos]
         if len(pos_players) == 0:
             continue
-        starters = pos_players.nlargest(min(1, len(pos_players)), "minutes_24_25")
+        starters = pos_players.nlargest(min(1, len(pos_players)), "minutes_2425")
         for _, row in starters.iterrows():
             if row["age"] >= 30:
                 age_risks.append(row["player"])
@@ -75,7 +75,7 @@ def analyze_squad(squad_df=None, db_df=None):
         print("  No age risks identified (no starter >= 30)")
 
     # --- Stats comparison vs. database ---
-    print("\n--- Performance vs. Database Averages ---")
+    print("\n--- Performance vs. Database Averages (squad figures are estimates) ---")
     db_outfield = db_df[db_df["position_group"] != "GK"].copy()
 
     squad_outfield = squad_df[squad_df["position_group"] != "GK"].copy()
@@ -84,10 +84,10 @@ def analyze_squad(squad_df=None, db_df=None):
         db_pos = db_outfield[db_outfield["position_group"] == pos]
         if len(db_pos) == 0:
             continue
-        mins = row["minutes_24_25"]
+        mins = row["minutes_2425"]
         if mins > 0:
-            g90 = row["goals_24_25"] / (mins / 90)
-            a90 = row["assists_24_25"] / (mins / 90)
+            g90 = row["goals_2425"] / (mins / 90)
+            a90 = row["assists_2425"] / (mins / 90)
             db_g90_avg = db_pos["goals_p90"].mean() if "goals_p90" in db_pos.columns else 0
             db_a90_avg = db_pos["assists_p90"].mean() if "assists_p90" in db_pos.columns else 0
             print(f"  {row['player']:30s}  g90={g90:.2f}(db avg {db_g90_avg:.2f})  a90={a90:.2f}(db avg {db_a90_avg:.2f})")
@@ -115,7 +115,7 @@ def analyze_squad(squad_df=None, db_df=None):
             if avg_age >= 30:
                 reasons.append(f"aging squad (avg age {avg_age:.0f})")
                 priority_score += 15
-            starters = pos_players.nlargest(1, "minutes_24_25")
+            starters = pos_players.nlargest(1, "minutes_2425")
             if len(starters) > 0 and starters.iloc[0]["age"] >= 30:
                 reasons.append(f"starter is {int(starters.iloc[0]['age'])}yo")
                 priority_score += 10

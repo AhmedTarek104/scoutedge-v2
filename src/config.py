@@ -94,6 +94,7 @@ LEAGUE_TIERS = {
     "Primera Division":     3,
 }
 
+# My own judgement of league strength, not measured from data.
 LEAGUE_DIFFICULTY = {
     "Premier League":          1.00,
     "La Liga":                 1.00,
